@@ -1,0 +1,3534 @@
+material_id,group,stratum,d
+wbm-1-752,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2647
+wbm-1-760,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1633
+wbm-1-765,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2274
+wbm-1-872,outlier,without,0.0032
+wbm-1-924,outlier,without,0.0012
+wbm-1-1364,outlier,without,-0.0349
+wbm-1-1834,outlier,without,0.0019
+wbm-1-1835,outlier,without,0.0014
+wbm-1-1839,outlier,without,0.002
+wbm-1-1943,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2579
+wbm-1-2062,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1643
+wbm-1-2063,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1575
+wbm-1-2065,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1866
+wbm-1-2077,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1887
+wbm-1-2274,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1667
+wbm-1-2303,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1513
+wbm-1-2304,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1067
+wbm-1-4289,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2091
+wbm-1-4912,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1657
+wbm-1-4922,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2486
+wbm-1-4982,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1353
+wbm-1-4987,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0897
+wbm-1-5151,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-1-5268,outlier,without,0.0122
+wbm-1-5460,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-1-6450,outlier,without,-0.0086
+wbm-1-6460,outlier,without,-0.0041
+wbm-1-7102,outlier,without,-0.0042
+wbm-1-7263,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0058
+wbm-1-7264,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3114
+wbm-1-7324,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1306
+wbm-1-7388,outlier,without,-0.0012
+wbm-1-7432,outlier,without,-0.0031
+wbm-1-7507,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-1-7569,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-1-7973,outlier,without,-0.005
+wbm-1-8233,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1115
+wbm-1-8253,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3218
+wbm-1-8509,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3162
+wbm-1-8599,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1582
+wbm-1-8612,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1164
+wbm-1-8836,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0061
+wbm-1-8846,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-1-8849,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2113
+wbm-1-9145,outlier,without,0.0003
+wbm-1-9755,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4298
+wbm-1-9756,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4164
+wbm-1-9757,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4301
+wbm-1-9791,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.752
+wbm-1-9792,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.7558
+wbm-1-9795,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.7406
+wbm-1-9995,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.205
+wbm-1-10001,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2137
+wbm-1-10102,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4721
+wbm-1-10103,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1294
+wbm-1-10104,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3706
+wbm-1-10252,outlier,without,0.0
+wbm-1-10360,outlier,without,-0.0029
+wbm-1-10483,outlier,without,-0.0128
+wbm-1-10488,outlier,without,-0.0131
+wbm-1-10503,outlier,without,-0.0092
+wbm-1-10770,outlier,without,-0.006
+wbm-1-10864,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2775
+wbm-1-11341,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0113
+wbm-1-12254,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4422
+wbm-1-12256,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3669
+wbm-1-12272,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0102
+wbm-1-12281,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.021
+wbm-1-12286,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2008
+wbm-1-12302,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2376
+wbm-1-12303,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2053
+wbm-1-12318,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-1-12359,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1236
+wbm-1-12389,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2105
+wbm-1-12391,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-1-12392,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0076
+wbm-1-12407,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0239
+wbm-1-12419,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2757
+wbm-1-12479,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.154
+wbm-1-12503,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1663
+wbm-1-12504,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1809
+wbm-1-12510,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1785
+wbm-1-12553,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2073
+wbm-1-12588,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2671
+wbm-1-12595,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.056
+wbm-1-12609,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.277
+wbm-1-12612,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1784
+wbm-1-12617,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2582
+wbm-1-12631,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-1-12674,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2516
+wbm-1-12675,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3171
+wbm-1-12677,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2001
+wbm-1-12741,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3186
+wbm-1-12742,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3214
+wbm-1-12801,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2548
+wbm-1-12803,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2514
+wbm-1-12809,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-1-12815,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.691
+wbm-1-12847,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2536
+wbm-1-12848,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.391
+wbm-1-12851,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1502
+wbm-1-12852,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0161
+wbm-1-12868,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4194
+wbm-1-12877,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2654
+wbm-1-12893,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-1-13969,outlier,without,-0.0093
+wbm-1-14746,outlier,without,-0.0493
+wbm-1-14749,outlier,without,0.0004
+wbm-1-14761,outlier,without,0.0132
+wbm-1-14799,outlier,without,0.0073
+wbm-1-14878,outlier,without,-0.0115
+wbm-1-14917,outlier,without,0.0135
+wbm-1-15154,outlier,without,0.0051
+wbm-1-15409,outlier,without,-0.023
+wbm-1-15416,outlier,without,0.0064
+wbm-1-15533,outlier,without,0.0046
+wbm-1-16678,outlier,without,0.0023
+wbm-1-16768,outlier,without,0.0028
+wbm-1-16811,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.436
+wbm-1-16847,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3032
+wbm-1-16897,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1735
+wbm-1-16898,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1982
+wbm-1-16950,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2777
+wbm-1-16952,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2849
+wbm-1-16961,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2141
+wbm-1-16987,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4421
+wbm-1-16990,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4653
+wbm-1-16992,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2039
+wbm-1-16993,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.6097
+wbm-1-16996,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5155
+wbm-1-17018,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1483
+wbm-1-17030,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-1-17064,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1448
+wbm-1-17078,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2918
+wbm-1-17079,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.304
+wbm-1-17081,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2689
+wbm-1-17092,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1513
+wbm-1-17105,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1312
+wbm-1-17121,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2809
+wbm-1-17124,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2937
+wbm-1-17158,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1885
+wbm-1-17167,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3177
+wbm-1-17197,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2667
+wbm-1-17209,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.413
+wbm-1-17225,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1935
+wbm-1-17226,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4541
+wbm-1-17237,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1161
+wbm-1-17240,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3535
+wbm-1-17245,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.197
+wbm-1-17248,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1384
+wbm-1-17274,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1431
+wbm-1-17317,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0715
+wbm-1-17322,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3217
+wbm-1-17323,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2788
+wbm-1-17345,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2388
+wbm-1-17370,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1319
+wbm-1-17398,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2885
+wbm-1-17431,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2267
+wbm-1-17432,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2209
+wbm-1-17434,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2111
+wbm-1-17443,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1366
+wbm-1-17444,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1508
+wbm-1-17451,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2269
+wbm-1-17482,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4065
+wbm-1-17491,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3023
+wbm-1-17517,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1166
+wbm-1-17656,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2063
+wbm-1-17687,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1452
+wbm-1-17688,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1564
+wbm-1-17768,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.114
+wbm-1-17822,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1306
+wbm-1-17846,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4749
+wbm-1-17847,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2994
+wbm-1-17870,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1646
+wbm-1-17877,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2656
+wbm-1-17927,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1787
+wbm-1-17972,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1504
+wbm-1-17990,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1831
+wbm-1-18018,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1349
+wbm-1-18035,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2866
+wbm-1-18113,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1048
+wbm-1-18118,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1759
+wbm-1-18121,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.204
+wbm-1-18183,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2219
+wbm-1-19415,outlier,without,0.0047
+wbm-1-20587,outlier,without,0.0089
+wbm-1-20925,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1433
+wbm-1-20927,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2446
+wbm-1-21332,outlier,without,-0.0307
+wbm-1-21423,outlier,without,0.0061
+wbm-1-22004,outlier,without,0.0053
+wbm-1-22578,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2047
+wbm-1-22932,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1639
+wbm-1-22933,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1643
+wbm-1-22998,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4344
+wbm-1-23000,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5611
+wbm-1-23001,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5724
+wbm-1-23004,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3225
+wbm-1-23363,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2564
+wbm-1-23551,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.128
+wbm-1-23557,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1288
+wbm-1-23559,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1644
+wbm-1-23564,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1312
+wbm-1-24066,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1601
+wbm-1-24386,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1251
+wbm-1-24394,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2877
+wbm-1-24395,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2794
+wbm-1-24489,outlier,without,0.0003
+wbm-1-24665,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1525
+wbm-1-24811,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.136
+wbm-1-24870,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2205
+wbm-1-24871,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1856
+wbm-1-24953,outlier,without,0.0001
+wbm-1-24960,outlier,without,-0.0333
+wbm-1-25113,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.381
+wbm-1-25114,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3451
+wbm-1-25115,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3257
+wbm-1-25167,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1183
+wbm-1-25476,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4394
+wbm-1-25479,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.6194
+wbm-1-25480,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5337
+wbm-1-25482,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4163
+wbm-1-25508,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3985
+wbm-1-25525,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1378
+wbm-1-25859,outlier,without,0.0052
+wbm-1-25969,outlier,without,0.0018
+wbm-1-26168,outlier,without,0.0023
+wbm-1-26921,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1091
+wbm-1-27272,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1403
+wbm-1-27329,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1195
+wbm-1-27713,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.284
+wbm-1-27892,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1262
+wbm-1-28132,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1961
+wbm-1-28158,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2836
+wbm-1-28163,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2026
+wbm-1-28165,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1794
+wbm-1-28605,outlier,without,0.0013
+wbm-1-28723,outlier,without,0.0036
+wbm-1-28974,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5323
+wbm-1-28975,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2567
+wbm-1-28987,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2091
+wbm-1-28989,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.321
+wbm-1-28994,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2119
+wbm-1-29007,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2321
+wbm-1-29014,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0108
+wbm-1-29018,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1114
+wbm-1-29019,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3476
+wbm-1-29022,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2311
+wbm-1-29025,outlier,with Mn/Fe/Co/Cr/Ni/V,0.1378
+wbm-1-29051,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3253
+wbm-1-29062,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2086
+wbm-1-29078,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3096
+wbm-1-29098,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2977
+wbm-1-29111,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3719
+wbm-1-29115,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5429
+wbm-1-29117,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5036
+wbm-1-29123,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3217
+wbm-1-29126,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.7277
+wbm-1-29127,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5262
+wbm-1-29129,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2674
+wbm-1-29131,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1981
+wbm-1-29135,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2625
+wbm-1-29137,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.292
+wbm-1-29139,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2532
+wbm-1-29147,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.6529
+wbm-1-29152,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.023
+wbm-1-29153,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.415
+wbm-1-29155,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4192
+wbm-1-29156,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3179
+wbm-1-29157,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4182
+wbm-1-29160,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4314
+wbm-1-29162,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2008
+wbm-1-29163,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2098
+wbm-1-29184,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2666
+wbm-1-29189,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.269
+wbm-1-29192,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3324
+wbm-1-29194,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2876
+wbm-1-29196,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3358
+wbm-1-29198,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1914
+wbm-1-29215,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.467
+wbm-1-29224,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5063
+wbm-1-29226,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4357
+wbm-1-29227,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2158
+wbm-1-29253,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1824
+wbm-1-29254,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0851
+wbm-1-29265,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2322
+wbm-1-29293,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3173
+wbm-1-29307,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1579
+wbm-1-29314,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2491
+wbm-1-29327,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3644
+wbm-1-29343,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1917
+wbm-1-29349,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3958
+wbm-1-29359,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2295
+wbm-1-29403,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2514
+wbm-1-29435,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1423
+wbm-1-29438,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1865
+wbm-1-29447,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2528
+wbm-1-29466,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5342
+wbm-1-29467,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2469
+wbm-1-29485,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2339
+wbm-1-29522,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2229
+wbm-1-29557,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3764
+wbm-1-29559,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1259
+wbm-1-29578,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3125
+wbm-1-29592,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2035
+wbm-1-29606,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3408
+wbm-1-29632,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3886
+wbm-1-29639,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1671
+wbm-1-29680,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2318
+wbm-1-29687,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4266
+wbm-1-29698,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1229
+wbm-1-29700,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3748
+wbm-1-29702,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2958
+wbm-1-29719,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5039
+wbm-1-29742,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.268
+wbm-1-29774,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3441
+wbm-1-29804,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2943
+wbm-1-29805,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2773
+wbm-1-29807,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2761
+wbm-1-29819,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3197
+wbm-1-29821,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3854
+wbm-1-29825,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2907
+wbm-1-29826,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2886
+wbm-1-29834,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4213
+wbm-1-29838,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2427
+wbm-1-29841,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1772
+wbm-1-29845,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.342
+wbm-1-29865,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1514
+wbm-1-29881,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0776
+wbm-1-29883,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3004
+wbm-1-29894,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2145
+wbm-1-29907,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2329
+wbm-1-29913,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4518
+wbm-1-29923,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1181
+wbm-1-29924,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1263
+wbm-1-29928,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1931
+wbm-1-29932,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3055
+wbm-1-30010,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2568
+wbm-1-30022,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1589
+wbm-1-30025,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1471
+wbm-1-30027,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2319
+wbm-1-30028,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1936
+wbm-1-30035,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3843
+wbm-1-30036,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4462
+wbm-1-30044,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-1-30063,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2883
+wbm-1-30066,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3099
+wbm-1-30078,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2206
+wbm-1-30081,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2043
+wbm-1-30082,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4279
+wbm-1-30083,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.427
+wbm-1-30086,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1413
+wbm-1-30100,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4098
+wbm-1-30114,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1273
+wbm-1-30294,outlier,without,0.0088
+wbm-1-30387,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2182
+wbm-1-30388,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1242
+wbm-1-30548,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1241
+wbm-1-31439,outlier,without,-0.0166
+wbm-1-31636,outlier,without,-0.013
+wbm-1-31669,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2197
+wbm-1-31736,outlier,without,0.011
+wbm-1-31777,outlier,without,-0.0145
+wbm-1-31862,outlier,without,0.008
+wbm-1-31881,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1598
+wbm-1-32200,outlier,without,-0.0656
+wbm-1-32253,outlier,without,0.0053
+wbm-1-32265,outlier,without,0.0075
+wbm-1-32295,outlier,without,-0.0543
+wbm-1-33033,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2189
+wbm-1-33091,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3189
+wbm-1-33339,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2158
+wbm-1-33537,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1474
+wbm-1-33883,outlier,without,-0.0117
+wbm-1-33919,outlier,without,-0.012
+wbm-1-33981,outlier,without,-0.0006
+wbm-1-36780,outlier,without,0.0178
+wbm-1-36792,outlier,without,0.016
+wbm-1-37336,outlier,without,0.0009
+wbm-1-37530,outlier,without,0.0063
+wbm-1-37533,outlier,without,0.0063
+wbm-1-37672,outlier,without,0.0055
+wbm-1-37970,outlier,without,-0.0842
+wbm-1-38097,outlier,without,0.0069
+wbm-1-38123,outlier,without,-0.0415
+wbm-1-38887,outlier,without,0.0153
+wbm-1-38938,outlier,without,0.0083
+wbm-1-38966,outlier,without,0.0037
+wbm-1-39190,outlier,without,-0.0142
+wbm-1-39194,outlier,without,-0.002
+wbm-1-39291,outlier,without,0.0091
+wbm-1-39354,outlier,without,0.008
+wbm-1-39402,outlier,without,-0.0311
+wbm-1-39518,outlier,without,0.0113
+wbm-1-39595,outlier,without,0.0055
+wbm-1-39674,outlier,without,0.0081
+wbm-1-39678,outlier,without,0.0076
+wbm-1-39700,outlier,without,0.0136
+wbm-1-39966,outlier,without,0.0156
+wbm-1-39988,outlier,without,-0.0101
+wbm-1-40241,outlier,without,-0.0027
+wbm-1-40620,outlier,without,0.0057
+wbm-1-40665,outlier,without,0.0164
+wbm-1-40756,outlier,without,0.0145
+wbm-1-40941,outlier,without,-0.0121
+wbm-1-40942,outlier,without,-0.0132
+wbm-1-41123,outlier,without,0.0134
+wbm-1-41144,outlier,without,-0.0479
+wbm-1-41642,outlier,without,0.0049
+wbm-1-41887,outlier,without,0.0127
+wbm-1-42763,outlier,without,0.008
+wbm-1-43100,outlier,without,-0.0071
+wbm-1-43392,outlier,without,-0.0048
+wbm-1-43797,outlier,without,0.0076
+wbm-1-43896,outlier,without,0.001
+wbm-1-43965,outlier,without,0.0008
+wbm-1-44242,outlier,without,0.0033
+wbm-1-44249,outlier,without,-0.0005
+wbm-1-44257,outlier,without,0.0003
+wbm-1-44396,outlier,without,0.0063
+wbm-1-44500,outlier,without,0.0064
+wbm-1-44507,outlier,without,0.0077
+wbm-1-45398,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1949
+wbm-1-45704,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1458
+wbm-1-45705,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1534
+wbm-1-45844,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2928
+wbm-1-45900,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1819
+wbm-1-45905,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2486
+wbm-1-46229,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2192
+wbm-1-48118,outlier,without,-0.0141
+wbm-1-48833,outlier,without,-0.0142
+wbm-1-48885,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1267
+wbm-1-48921,outlier,without,-0.0013
+wbm-1-49073,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3687
+wbm-1-49074,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0049
+wbm-1-49075,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.178
+wbm-1-49082,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2367
+wbm-1-49091,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3382
+wbm-1-49278,outlier,without,0.0003
+wbm-1-49391,outlier,without,-0.0296
+wbm-1-49414,outlier,without,0.0033
+wbm-1-49439,outlier,without,-0.022
+wbm-1-49476,outlier,without,0.0253
+wbm-1-49645,outlier,without,0.0084
+wbm-1-50105,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3495
+wbm-1-50275,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1029
+wbm-1-50395,outlier,without,-0.0004
+wbm-1-50411,outlier,without,0.0004
+wbm-1-50460,outlier,without,-0.0009
+wbm-1-50690,outlier,without,-0.0008
+wbm-1-50792,outlier,without,-0.0007
+wbm-1-51236,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1655
+wbm-1-51247,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1828
+wbm-1-51389,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1348
+wbm-1-51659,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0233
+wbm-1-51663,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1632
+wbm-1-51850,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3737
+wbm-1-52755,outlier,without,0.0005
+wbm-1-52929,outlier,without,0.0032
+wbm-1-53298,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1319
+wbm-1-53572,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2381
+wbm-1-53582,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1736
+wbm-1-54036,outlier,without,-0.0138
+wbm-1-54837,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.219
+wbm-1-54880,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1073
+wbm-1-55034,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2229
+wbm-1-55040,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2471
+wbm-1-55053,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1752
+wbm-1-55063,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2496
+wbm-1-55083,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2393
+wbm-1-57000,outlier,without,-0.004
+wbm-1-57779,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1407
+wbm-1-58188,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0156
+wbm-1-58286,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.201
+wbm-1-58287,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1778
+wbm-1-58308,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1517
+wbm-1-58310,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1189
+wbm-1-58470,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1999
+wbm-1-58748,outlier,without,0.0044
+wbm-1-58909,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0148
+wbm-1-59197,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1343
+wbm-1-59324,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-1-59612,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0674
+wbm-1-59922,outlier,without,0.0133
+wbm-1-60511,outlier,without,-0.0007
+wbm-1-60884,outlier,without,0.0047
+wbm-2-1377,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2239
+wbm-2-1381,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2107
+wbm-2-1401,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1786
+wbm-2-1551,outlier,without,0.0006
+wbm-2-2370,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1562
+wbm-2-2485,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1723
+wbm-2-2908,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3421
+wbm-2-3332,outlier,without,-0.0081
+wbm-2-3736,outlier,without,0.0022
+wbm-2-4415,outlier,without,0.0037
+wbm-2-4435,outlier,without,0.0016
+wbm-2-4833,outlier,without,-0.0138
+wbm-2-4854,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0197
+wbm-2-4926,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1761
+wbm-2-4929,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2156
+wbm-2-5673,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1693
+wbm-2-5755,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-2-5955,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-2-6019,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2113
+wbm-2-6023,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1469
+wbm-2-6122,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1642
+wbm-2-7048,outlier,without,-0.0095
+wbm-2-7890,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1832
+wbm-2-8197,outlier,without,-0.0045
+wbm-2-8205,outlier,without,0.0017
+wbm-2-8207,outlier,without,-0.0444
+wbm-2-8670,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2593
+wbm-2-8746,outlier,without,0.0038
+wbm-2-8793,outlier,without,-0.0094
+wbm-2-8868,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-2-8878,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-2-8966,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3231
+wbm-2-8970,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1595
+wbm-2-8974,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1674
+wbm-2-8981,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2042
+wbm-2-8984,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1226
+wbm-2-8988,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1753
+wbm-2-8989,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1782
+wbm-2-8993,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1188
+wbm-2-9017,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1759
+wbm-2-9218,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-2-9230,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-2-9241,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3037
+wbm-2-9246,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-2-9247,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-2-9249,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2061
+wbm-2-9574,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1361
+wbm-2-10184,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3621
+wbm-2-10246,outlier,without,0.0031
+wbm-2-10296,outlier,without,0.004
+wbm-2-10429,outlier,without,-0.0067
+wbm-2-10618,outlier,without,-0.0003
+wbm-2-10689,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0107
+wbm-2-11050,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0088
+wbm-2-11189,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1386
+wbm-2-11984,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0068
+wbm-2-12332,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0065
+wbm-2-12352,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2482
+wbm-2-12373,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0139
+wbm-2-12378,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0109
+wbm-2-12413,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0423
+wbm-2-12416,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0085
+wbm-2-12417,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-2-12418,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-2-12453,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1534
+wbm-2-12461,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2179
+wbm-2-12489,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2214
+wbm-2-12492,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2336
+wbm-2-12493,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1567
+wbm-2-12497,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1529
+wbm-2-12538,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5045
+wbm-2-12547,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2922
+wbm-2-12599,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1493
+wbm-2-12613,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3857
+wbm-2-12627,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0051
+wbm-2-12655,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-2-12656,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1881
+wbm-2-12702,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0113
+wbm-2-12718,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3801
+wbm-2-12731,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1275
+wbm-2-12743,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2948
+wbm-2-12747,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1232
+wbm-2-12748,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.136
+wbm-2-12752,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2921
+wbm-2-12801,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1876
+wbm-2-12805,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1462
+wbm-2-12824,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.116
+wbm-2-12830,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.349
+wbm-2-12836,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-2-12861,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4176
+wbm-2-12889,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1446
+wbm-2-15045,outlier,without,-0.028
+wbm-2-15080,outlier,without,-0.0012
+wbm-2-15092,outlier,without,0.0083
+wbm-2-15104,outlier,without,-0.006
+wbm-2-15275,outlier,without,-0.0105
+wbm-2-16482,outlier,without,0.0039
+wbm-2-16703,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2052
+wbm-2-16705,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2209
+wbm-2-16746,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-2-16769,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-2-16837,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0707
+wbm-2-16880,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.169
+wbm-2-16882,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1362
+wbm-2-16902,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1951
+wbm-2-16957,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2172
+wbm-2-17075,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1812
+wbm-2-17117,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1209
+wbm-2-17222,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2863
+wbm-2-17267,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0369
+wbm-2-17269,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2158
+wbm-2-17280,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3525
+wbm-2-17335,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2139
+wbm-2-17337,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2061
+wbm-2-17426,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2204
+wbm-2-17442,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2845
+wbm-2-17493,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.147
+wbm-2-17498,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1812
+wbm-2-17503,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3716
+wbm-2-17564,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1199
+wbm-2-17892,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1849
+wbm-2-17952,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1445
+wbm-2-18025,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2442
+wbm-2-18027,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1954
+wbm-2-18047,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3921
+wbm-2-18070,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2099
+wbm-2-18079,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1458
+wbm-2-18124,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3112
+wbm-2-18165,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1978
+wbm-2-18224,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2582
+wbm-2-18228,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1932
+wbm-2-18266,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1912
+wbm-2-18295,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1805
+wbm-2-18306,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1633
+wbm-2-18309,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2225
+wbm-2-20522,outlier,without,-0.0062
+wbm-2-21588,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2699
+wbm-2-21845,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1359
+wbm-2-21918,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0108
+wbm-2-21923,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2625
+wbm-2-21924,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.12
+wbm-2-23279,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1455
+wbm-2-23280,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2065
+wbm-2-23399,outlier,without,0.004
+wbm-2-23630,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.272
+wbm-2-23726,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1118
+wbm-2-23968,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2252
+wbm-2-24349,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1274
+wbm-2-24470,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3433
+wbm-2-24549,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3215
+wbm-2-24550,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1392
+wbm-2-24561,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2173
+wbm-2-24796,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.139
+wbm-2-24885,outlier,without,-0.006
+wbm-2-24928,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1141
+wbm-2-25332,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2397
+wbm-2-25335,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3537
+wbm-2-25336,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1884
+wbm-2-25649,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.153
+wbm-2-25692,outlier,without,-0.0036
+wbm-2-25760,outlier,without,-0.0104
+wbm-2-25847,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1485
+wbm-2-25849,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2314
+wbm-2-26039,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1505
+wbm-2-26139,outlier,without,0.0042
+wbm-2-26302,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1993
+wbm-2-26328,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2052
+wbm-2-26331,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3105
+wbm-2-26336,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.423
+wbm-2-26345,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4024
+wbm-2-26349,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2799
+wbm-2-26677,outlier,without,0.0027
+wbm-2-27017,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-2-27161,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5769
+wbm-2-27162,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0102
+wbm-2-27163,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0153
+wbm-2-27169,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1277
+wbm-2-27254,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2612
+wbm-2-27262,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2063
+wbm-2-27264,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3996
+wbm-2-27300,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2895
+wbm-2-27312,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-2-27314,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.178
+wbm-2-27324,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2091
+wbm-2-27326,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1331
+wbm-2-27355,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3605
+wbm-2-27358,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0126
+wbm-2-27362,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3826
+wbm-2-27379,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-27434,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0781
+wbm-2-27454,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5197
+wbm-2-27460,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2823
+wbm-2-27506,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2358
+wbm-2-27515,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2334
+wbm-2-27517,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2346
+wbm-2-27518,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.29
+wbm-2-27520,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.198
+wbm-2-27528,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0938
+wbm-2-27545,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2642
+wbm-2-27548,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3441
+wbm-2-27549,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2261
+wbm-2-27554,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1461
+wbm-2-27577,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.181
+wbm-2-27589,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3763
+wbm-2-27600,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1507
+wbm-2-27632,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0091
+wbm-2-27651,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2943
+wbm-2-27662,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1876
+wbm-2-27744,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3564
+wbm-2-27752,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1927
+wbm-2-27759,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3224
+wbm-2-27760,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.58
+wbm-2-27796,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.233
+wbm-2-27816,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-2-27839,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-2-27841,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3538
+wbm-2-27865,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1734
+wbm-2-27867,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1542
+wbm-2-27900,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.752
+wbm-2-27922,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1881
+wbm-2-27934,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-2-27950,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4188
+wbm-2-28011,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1927
+wbm-2-28016,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1746
+wbm-2-28048,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3214
+wbm-2-28053,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1914
+wbm-2-28065,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1973
+wbm-2-28067,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3191
+wbm-2-28128,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3708
+wbm-2-28157,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.182
+wbm-2-28268,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5426
+wbm-2-28269,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-2-28305,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4124
+wbm-2-28307,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2898
+wbm-2-28308,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3792
+wbm-2-28323,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1504
+wbm-2-28334,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3908
+wbm-2-28351,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1465
+wbm-2-28355,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2481
+wbm-2-28359,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2953
+wbm-2-28375,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.362
+wbm-2-28377,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1352
+wbm-2-28525,outlier,without,-0.0252
+wbm-2-28647,outlier,without,0.0091
+wbm-2-29208,outlier,without,0.0221
+wbm-2-29527,outlier,without,-0.0301
+wbm-2-29531,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1888
+wbm-2-29561,outlier,without,0.0155
+wbm-2-29753,outlier,without,0.0146
+wbm-2-30803,outlier,without,-0.0008
+wbm-2-30897,outlier,without,-0.008
+wbm-2-30988,outlier,without,-0.0117
+wbm-2-32142,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0045
+wbm-2-32822,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-2-33321,outlier,without,0.0014
+wbm-2-33357,outlier,without,-0.2132
+wbm-2-33613,outlier,without,-0.0209
+wbm-2-33803,outlier,without,0.0017
+wbm-2-33873,outlier,without,0.0121
+wbm-2-33881,outlier,without,0.0126
+wbm-2-34302,outlier,without,0.0102
+wbm-2-34422,outlier,without,0.0008
+wbm-2-34498,outlier,without,0.0093
+wbm-2-34503,outlier,without,0.0006
+wbm-2-34569,outlier,without,-0.0301
+wbm-2-34828,outlier,without,0.0012
+wbm-2-34884,outlier,without,-0.0107
+wbm-2-35022,outlier,without,-0.0096
+wbm-2-35195,outlier,without,0.0044
+wbm-2-36930,outlier,without,0.0106
+wbm-2-36978,outlier,without,-0.0114
+wbm-2-37007,outlier,without,-0.0015
+wbm-2-37079,outlier,without,-0.1012
+wbm-2-37091,outlier,without,-0.1201
+wbm-2-37139,outlier,without,0.0027
+wbm-2-37143,outlier,without,-0.0501
+wbm-2-37207,outlier,without,-0.0459
+wbm-2-37814,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1964
+wbm-2-37984,outlier,without,0.0062
+wbm-2-38099,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1628
+wbm-2-38647,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2655
+wbm-2-38648,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1818
+wbm-2-38684,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3013
+wbm-2-38690,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2052
+wbm-2-38693,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0535
+wbm-2-40477,outlier,without,0.0043
+wbm-2-40832,outlier,without,-0.0074
+wbm-2-41336,outlier,without,-0.0007
+wbm-2-41537,outlier,without,0.0066
+wbm-2-42028,outlier,without,-0.0038
+wbm-2-42058,outlier,without,0.0044
+wbm-2-42060,outlier,without,0.0101
+wbm-2-42078,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1749
+wbm-2-42304,outlier,without,0.0028
+wbm-2-43129,outlier,without,0.0043
+wbm-2-43308,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0108
+wbm-2-43376,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-2-43422,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1163
+wbm-2-43429,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-2-43436,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.007
+wbm-2-43542,outlier,without,0.011
+wbm-2-44209,outlier,without,-0.0781
+wbm-2-44247,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1107
+wbm-2-44257,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2657
+wbm-2-44265,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1921
+wbm-2-44280,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1502
+wbm-2-44655,outlier,without,-0.0065
+wbm-2-44793,outlier,without,-0.003
+wbm-2-44857,outlier,without,-0.0131
+wbm-2-45182,outlier,without,0.0115
+wbm-2-45805,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4235
+wbm-2-45806,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.006
+wbm-2-46971,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-2-47148,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0077
+wbm-2-47150,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0073
+wbm-2-47166,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1149
+wbm-2-47305,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.205
+wbm-2-47524,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1281
+wbm-2-47532,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2023
+wbm-2-47566,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.112
+wbm-2-47571,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.194
+wbm-2-47595,outlier,without,-0.0049
+wbm-2-48060,outlier,without,-0.0069
+wbm-2-50241,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.151
+wbm-2-50283,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1184
+wbm-2-50621,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.015
+wbm-2-50626,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-2-50635,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0097
+wbm-2-50674,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-2-50681,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-2-50702,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0045
+wbm-2-50707,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0149
+wbm-2-50782,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-2-52232,outlier,without,0.001
+wbm-3-612,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1239
+wbm-3-811,outlier,without,0.0012
+wbm-3-1267,outlier,without,0.0048
+wbm-3-1368,outlier,without,-0.0005
+wbm-3-1889,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.16
+wbm-3-1891,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2189
+wbm-3-1920,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1339
+wbm-3-2667,outlier,without,0.0032
+wbm-3-3568,outlier,without,0.0061
+wbm-3-4069,outlier,without,-0.0042
+wbm-3-4476,outlier,without,0.0134
+wbm-3-4681,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2548
+wbm-3-4685,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.158
+wbm-3-5019,outlier,without,0.0097
+wbm-3-5288,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-5619,outlier,without,0.0017
+wbm-3-5909,outlier,without,-0.0008
+wbm-3-5947,outlier,without,-0.0022
+wbm-3-6762,outlier,without,0.0047
+wbm-3-7247,outlier,without,-0.0041
+wbm-3-7426,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2462
+wbm-3-7522,outlier,without,0.0036
+wbm-3-8148,outlier,without,-0.0061
+wbm-3-8926,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-3-9025,outlier,without,0.0053
+wbm-3-9052,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-9053,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-3-9190,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1239
+wbm-3-9289,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0085
+wbm-3-9359,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1844
+wbm-3-9805,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1473
+wbm-3-10374,outlier,without,0.0033
+wbm-3-11261,outlier,without,0.0058
+wbm-3-11325,outlier,without,0.0059
+wbm-3-11616,outlier,without,-0.2706
+wbm-3-11758,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1969
+wbm-3-11909,outlier,without,-0.0053
+wbm-3-11930,outlier,without,0.0057
+wbm-3-11934,outlier,without,0.0042
+wbm-3-12035,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-3-12343,outlier,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-3-12461,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2022
+wbm-3-12559,outlier,without,-0.0011
+wbm-3-12620,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1999
+wbm-3-12621,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1924
+wbm-3-12624,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1733
+wbm-3-12726,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1613
+wbm-3-12727,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1603
+wbm-3-12849,outlier,without,-0.0047
+wbm-3-12929,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-3-13073,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0079
+wbm-3-13090,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2713
+wbm-3-13093,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.223
+wbm-3-13097,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1925
+wbm-3-13127,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1242
+wbm-3-13344,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0074
+wbm-3-13355,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0037
+wbm-3-13361,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2347
+wbm-3-13364,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1175
+wbm-3-13372,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0072
+wbm-3-13400,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-3-13544,outlier,without,-0.0059
+wbm-3-14551,outlier,without,0.0023
+wbm-3-14559,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.45
+wbm-3-14927,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-3-15033,outlier,without,-0.0004
+wbm-3-17018,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-3-18120,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2867
+wbm-3-18139,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2543
+wbm-3-18141,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1778
+wbm-3-18143,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-3-18183,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0202
+wbm-3-18207,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1829
+wbm-3-18217,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2906
+wbm-3-18245,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2524
+wbm-3-18251,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0085
+wbm-3-18252,outlier,with Mn/Fe/Co/Cr/Ni/V,0.009
+wbm-3-18258,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-3-18262,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-18264,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1489
+wbm-3-18271,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1865
+wbm-3-18293,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2308
+wbm-3-18297,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-3-18328,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1155
+wbm-3-18329,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1405
+wbm-3-18344,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-18371,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.153
+wbm-3-18393,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-3-18419,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0706
+wbm-3-18449,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.166
+wbm-3-18454,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2243
+wbm-3-18456,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1913
+wbm-3-18475,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1315
+wbm-3-18478,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1929
+wbm-3-18503,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0105
+wbm-3-18521,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1388
+wbm-3-18541,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2555
+wbm-3-18570,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2402
+wbm-3-18589,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1636
+wbm-3-18594,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0117
+wbm-3-18833,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1332
+wbm-3-18834,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1489
+wbm-3-18835,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1536
+wbm-3-18837,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1649
+wbm-3-18879,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3056
+wbm-3-18925,outlier,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-18966,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.01
+wbm-3-19008,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-3-19010,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-3-19011,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-3-19016,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-3-19034,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2879
+wbm-3-19050,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1186
+wbm-3-19057,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1011
+wbm-3-19068,outlier,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-3-19072,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-3-20912,outlier,without,-0.0091
+wbm-3-21064,outlier,without,-0.0049
+wbm-3-21490,outlier,without,0.0033
+wbm-3-22182,outlier,without,-0.0392
+wbm-3-23506,outlier,without,-0.0057
+wbm-3-23786,outlier,without,0.0042
+wbm-3-23834,outlier,without,0.0012
+wbm-3-24236,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1702
+wbm-3-24523,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0012
+wbm-3-24605,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-3-24619,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2681
+wbm-3-24816,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2279
+wbm-3-24820,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1777
+wbm-3-24900,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.092
+wbm-3-25184,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2335
+wbm-3-25205,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2387
+wbm-3-25586,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2761
+wbm-3-25595,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2013
+wbm-3-25598,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.226
+wbm-3-25720,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.239
+wbm-3-25774,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1149
+wbm-3-25910,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1657
+wbm-3-25934,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.138
+wbm-3-26217,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1286
+wbm-3-26309,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-3-26388,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1806
+wbm-3-26700,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3111
+wbm-3-26705,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0745
+wbm-3-26784,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1388
+wbm-3-26789,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2672
+wbm-3-26934,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1309
+wbm-3-27090,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2512
+wbm-3-27108,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.192
+wbm-3-27192,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1717
+wbm-3-27265,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1147
+wbm-3-27271,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2435
+wbm-3-27303,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1284
+wbm-3-28834,outlier,without,0.0004
+wbm-3-29270,outlier,without,0.0024
+wbm-3-31467,outlier,without,-0.0168
+wbm-3-32467,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1268
+wbm-3-33111,outlier,without,0.0013
+wbm-3-33209,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2315
+wbm-3-33939,outlier,without,0.005
+wbm-3-34932,outlier,without,-0.0006
+wbm-3-35096,outlier,without,-0.0077
+wbm-3-35206,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-3-35246,outlier,without,0.0012
+wbm-3-35386,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-3-35498,outlier,without,0.0071
+wbm-3-35848,outlier,without,0.001
+wbm-3-36278,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-3-36664,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0065
+wbm-3-36679,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.218
+wbm-3-37050,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3713
+wbm-3-37118,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3555
+wbm-3-37946,outlier,without,-0.0016
+wbm-3-38093,outlier,without,-0.0009
+wbm-3-38113,outlier,without,0.0032
+wbm-3-38128,outlier,without,-0.0012
+wbm-3-38575,outlier,without,-0.0048
+wbm-3-38719,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0051
+wbm-3-38739,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1778
+wbm-3-39315,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2493
+wbm-3-39318,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1142
+wbm-3-39319,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2262
+wbm-3-39323,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4044
+wbm-3-39325,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2966
+wbm-3-39618,outlier,without,0.011
+wbm-3-39714,outlier,without,-0.0049
+wbm-3-40339,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3028
+wbm-3-40398,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.364
+wbm-3-40435,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1392
+wbm-3-40437,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1929
+wbm-3-40445,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0095
+wbm-3-40468,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2026
+wbm-3-40486,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0075
+wbm-3-40505,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2089
+wbm-3-40539,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.282
+wbm-3-40618,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2628
+wbm-3-40624,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1652
+wbm-3-40627,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1637
+wbm-3-40744,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3419
+wbm-3-40747,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2905
+wbm-3-40780,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0095
+wbm-3-40793,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.007
+wbm-3-40805,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.8896
+wbm-3-40833,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.141
+wbm-3-40873,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.099
+wbm-3-40878,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-3-40880,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5407
+wbm-3-40929,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1128
+wbm-3-40964,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-3-40971,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.008
+wbm-3-40975,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2114
+wbm-3-40978,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0041
+wbm-3-41015,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1592
+wbm-3-41079,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2736
+wbm-3-41087,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2056
+wbm-3-41132,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2691
+wbm-3-41180,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3008
+wbm-3-41182,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.191
+wbm-3-41186,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3386
+wbm-3-41191,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1781
+wbm-3-41194,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2029
+wbm-3-41341,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2138
+wbm-3-41349,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1398
+wbm-3-41388,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3038
+wbm-3-41476,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-3-41477,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.26
+wbm-3-41479,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3157
+wbm-3-41480,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1402
+wbm-3-41520,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3743
+wbm-3-41586,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.163
+wbm-3-41653,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1591
+wbm-3-41662,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1765
+wbm-3-41914,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1477
+wbm-3-41970,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0054
+wbm-3-42020,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4301
+wbm-3-42114,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2687
+wbm-3-42478,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0063
+wbm-3-42524,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2996
+wbm-3-42552,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2885
+wbm-3-42648,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3371
+wbm-3-42698,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3871
+wbm-3-42791,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2154
+wbm-3-42872,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3358
+wbm-3-42913,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1832
+wbm-3-42923,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-3-42929,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4437
+wbm-3-42934,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-3-42936,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-3-42966,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5031
+wbm-3-43021,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1296
+wbm-3-43065,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1897
+wbm-3-43069,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0029
+wbm-3-43106,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2326
+wbm-3-43117,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.169
+wbm-3-43142,outlier,without,-0.0072
+wbm-3-43398,outlier,without,-0.0072
+wbm-3-43399,outlier,without,0.0104
+wbm-3-43412,outlier,without,0.0095
+wbm-3-43572,outlier,without,0.0097
+wbm-3-43639,outlier,without,0.0089
+wbm-3-44186,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0301
+wbm-3-44360,outlier,without,-0.0008
+wbm-3-44654,outlier,without,0.0093
+wbm-3-44818,outlier,without,-0.0033
+wbm-3-44827,outlier,without,0.014
+wbm-3-44837,outlier,without,0.0085
+wbm-3-45140,outlier,without,-0.1075
+wbm-3-46319,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0104
+wbm-3-46462,outlier,without,0.0023
+wbm-3-46786,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1702
+wbm-3-47000,outlier,without,0.0067
+wbm-3-47015,outlier,without,0.0021
+wbm-3-47165,outlier,without,0.0015
+wbm-3-49052,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0099
+wbm-3-49926,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-3-50163,outlier,without,0.0035
+wbm-3-50271,outlier,without,-0.0014
+wbm-3-50551,outlier,without,-0.0
+wbm-3-50552,outlier,without,-0.0003
+wbm-3-50553,outlier,without,-0.0003
+wbm-3-50977,outlier,without,0.0062
+wbm-3-51089,outlier,without,-0.0091
+wbm-3-51673,outlier,without,-0.0558
+wbm-3-51804,outlier,without,0.0038
+wbm-3-52432,outlier,without,0.0096
+wbm-3-52469,outlier,without,0.0062
+wbm-3-52527,outlier,without,0.0047
+wbm-3-52528,outlier,without,-0.0116
+wbm-3-52642,outlier,without,-0.0475
+wbm-3-52736,outlier,without,0.0059
+wbm-3-52789,outlier,without,-0.0404
+wbm-3-56569,outlier,without,0.0031
+wbm-3-56711,outlier,without,0.0046
+wbm-3-56896,outlier,without,0.0047
+wbm-3-56918,outlier,without,-0.0444
+wbm-3-56994,outlier,without,0.0064
+wbm-3-56997,outlier,without,0.0032
+wbm-3-57004,outlier,without,0.0055
+wbm-3-57183,outlier,without,0.006
+wbm-3-57421,outlier,without,-0.0204
+wbm-3-57573,outlier,without,-0.0007
+wbm-3-57583,outlier,without,0.0059
+wbm-3-57716,outlier,without,-0.0006
+wbm-3-57776,outlier,without,0.0015
+wbm-3-58070,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-3-59124,outlier,without,0.0004
+wbm-3-59186,outlier,without,0.008
+wbm-3-59284,outlier,without,0.0012
+wbm-3-60988,outlier,without,-0.0005
+wbm-3-63574,outlier,without,-0.0027
+wbm-3-63644,outlier,without,0.0161
+wbm-3-63715,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.052
+wbm-3-63716,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0133
+wbm-3-63726,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-3-63782,outlier,without,-0.0136
+wbm-3-63793,outlier,without,-0.009
+wbm-3-63882,outlier,without,0.002
+wbm-3-63887,outlier,without,0.0044
+wbm-3-63888,outlier,without,0.0031
+wbm-3-63926,outlier,without,0.012
+wbm-3-63982,outlier,without,0.0029
+wbm-3-65230,outlier,without,0.0132
+wbm-3-65235,outlier,without,-0.0022
+wbm-3-65308,outlier,without,-0.0038
+wbm-3-65310,outlier,without,-0.0179
+wbm-3-65344,outlier,without,-0.0
+wbm-3-65396,outlier,without,-0.0008
+wbm-3-65510,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-3-65521,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1924
+wbm-3-65552,outlier,without,-0.0419
+wbm-3-65568,outlier,without,-0.0266
+wbm-3-65611,outlier,without,0.0015
+wbm-3-65716,outlier,without,0.008
+wbm-3-65762,outlier,without,0.0001
+wbm-3-67095,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2594
+wbm-3-67458,outlier,without,-0.001
+wbm-3-67510,outlier,without,-0.0011
+wbm-3-67537,outlier,without,-0.0015
+wbm-3-67708,outlier,without,0.0048
+wbm-3-67864,outlier,without,0.0027
+wbm-3-68024,outlier,without,-0.0008
+wbm-3-68333,outlier,without,0.0071
+wbm-3-68665,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0119
+wbm-3-68692,outlier,without,0.0015
+wbm-3-68862,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2114
+wbm-3-68875,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4157
+wbm-3-69267,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-3-69276,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1727
+wbm-3-70001,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-3-70144,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-3-70415,outlier,without,0.0088
+wbm-3-70974,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1394
+wbm-3-71015,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2185
+wbm-3-71239,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2996
+wbm-3-71247,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-3-71318,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2724
+wbm-3-71759,outlier,without,0.0008
+wbm-3-71792,outlier,without,-0.025
+wbm-3-72028,outlier,without,0.0028
+wbm-3-73395,outlier,without,0.0094
+wbm-3-74017,outlier,without,-0.1088
+wbm-3-74155,outlier,without,0.0018
+wbm-3-74567,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-3-74643,outlier,without,-0.0162
+wbm-3-74985,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2129
+wbm-3-75132,outlier,without,-0.003
+wbm-3-75138,outlier,without,0.0055
+wbm-3-75437,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-3-75479,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0178
+wbm-3-75510,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-3-75573,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0175
+wbm-3-75579,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0054
+wbm-3-75580,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-3-77616,outlier,without,0.0011
+wbm-3-77808,outlier,without,-0.001
+wbm-3-77910,outlier,without,0.0077
+wbm-3-78285,outlier,without,0.0036
+wbm-3-78475,outlier,without,0.0053
+wbm-3-78477,outlier,without,0.0024
+wbm-3-78691,outlier,without,0.0018
+wbm-3-78985,outlier,without,0.005
+wbm-3-79050,outlier,without,-0.019
+wbm-4-172,outlier,without,0.0013
+wbm-4-216,outlier,without,0.0048
+wbm-4-351,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-4-2513,outlier,without,-0.0004
+wbm-4-2640,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1947
+wbm-4-2707,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0222
+wbm-4-3036,outlier,without,0.0014
+wbm-4-3071,outlier,without,-0.0029
+wbm-4-3103,outlier,without,-0.0011
+wbm-4-3465,outlier,without,0.0058
+wbm-4-3501,outlier,without,0.0087
+wbm-4-3597,outlier,without,-0.0103
+wbm-4-3621,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-3628,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0132
+wbm-4-3636,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-4-3637,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0096
+wbm-4-3713,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-4-3745,outlier,without,-0.0086
+wbm-4-4125,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-4-4166,outlier,without,0.0122
+wbm-4-4190,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-4-4199,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-4-4267,outlier,without,-0.002
+wbm-4-4751,outlier,without,0.0187
+wbm-4-4803,outlier,without,-0.0006
+wbm-4-5820,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-4-5911,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0098
+wbm-4-5913,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0054
+wbm-4-5934,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3681
+wbm-4-6577,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-4-6656,outlier,without,-0.0101
+wbm-4-6704,outlier,without,0.0026
+wbm-4-6720,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1926
+wbm-4-7133,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-4-7292,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-4-8002,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0296
+wbm-4-8253,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-4-8254,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3377
+wbm-4-8362,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2526
+wbm-4-8515,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0051
+wbm-4-8651,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-4-8687,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1311
+wbm-4-8715,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2272
+wbm-4-8782,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0117
+wbm-4-8830,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-4-8900,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1337
+wbm-4-10872,outlier,without,0.0034
+wbm-4-10999,outlier,without,-0.0034
+wbm-4-11129,outlier,without,-0.0856
+wbm-4-11133,outlier,without,0.0038
+wbm-4-11152,outlier,without,-0.0043
+wbm-4-11284,outlier,without,0.0045
+wbm-4-11661,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-4-12313,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1786
+wbm-4-12333,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0052
+wbm-4-12349,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.306
+wbm-4-12474,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-4-12640,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.309
+wbm-4-12648,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3321
+wbm-4-12676,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.195
+wbm-4-12695,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1586
+wbm-4-12815,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-4-13786,outlier,without,-0.0016
+wbm-4-13800,outlier,without,-0.0101
+wbm-4-14438,outlier,without,0.0041
+wbm-4-14442,outlier,without,0.0
+wbm-4-15463,outlier,without,-0.0063
+wbm-4-15510,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1057
+wbm-4-15864,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0016
+wbm-4-16394,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0038
+wbm-4-17195,outlier,without,0.0002
+wbm-4-17266,outlier,without,-0.012
+wbm-4-17495,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0077
+wbm-4-18076,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1677
+wbm-4-18382,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-4-18481,outlier,without,-0.0262
+wbm-4-19031,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-4-19058,outlier,without,0.0069
+wbm-4-19083,outlier,without,0.0066
+wbm-4-19489,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-4-19853,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-4-20247,outlier,without,-0.0037
+wbm-4-20512,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0158
+wbm-4-20514,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0082
+wbm-4-20552,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2578
+wbm-4-20574,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0094
+wbm-4-20614,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-4-20615,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.347
+wbm-4-20619,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3226
+wbm-4-20630,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-4-20732,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4481
+wbm-4-20740,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0088
+wbm-4-20745,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3108
+wbm-4-20750,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-4-20769,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2751
+wbm-4-20777,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1148
+wbm-4-20781,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-4-20836,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-4-20849,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0049
+wbm-4-20865,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0083
+wbm-4-21060,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-4-21096,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.6035
+wbm-4-21124,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-4-21246,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.13
+wbm-4-21248,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1154
+wbm-4-21271,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5133
+wbm-4-21628,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2667
+wbm-4-21666,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.143
+wbm-4-21782,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-4-21798,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2116
+wbm-4-21848,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2165
+wbm-4-21854,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2617
+wbm-4-21877,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0027
+wbm-4-22022,outlier,without,0.0124
+wbm-4-22354,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-4-22357,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-4-23285,outlier,without,0.0004
+wbm-4-23406,outlier,without,-0.0005
+wbm-4-23409,outlier,without,0.0004
+wbm-4-23419,outlier,without,0.0009
+wbm-4-23527,outlier,without,0.0069
+wbm-4-23667,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.024
+wbm-4-24503,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-4-24915,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-4-24946,outlier,without,-0.0422
+wbm-4-25321,outlier,without,0.0042
+wbm-4-25322,outlier,without,-0.0114
+wbm-4-25393,outlier,without,-0.0025
+wbm-4-25434,outlier,without,0.0013
+wbm-4-25565,outlier,without,0.0072
+wbm-4-25589,outlier,without,0.0002
+wbm-4-25590,outlier,without,0.0055
+wbm-4-25591,outlier,without,0.0057
+wbm-4-25599,outlier,without,0.0054
+wbm-4-25616,outlier,without,0.0093
+wbm-4-25683,outlier,without,0.0042
+wbm-4-28288,outlier,without,0.0028
+wbm-4-28356,outlier,without,0.009
+wbm-4-28422,outlier,without,0.013
+wbm-4-28798,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-4-29110,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-4-29165,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0111
+wbm-4-29169,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0206
+wbm-4-29643,outlier,without,0.0133
+wbm-4-29663,outlier,without,-0.0074
+wbm-4-29784,outlier,without,-0.0116
+wbm-4-29808,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-4-29810,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0168
+wbm-4-32196,outlier,without,-0.0181
+wbm-4-32203,outlier,without,0.0054
+wbm-4-32268,outlier,without,0.0028
+wbm-4-32634,outlier,without,0.0006
+wbm-4-33056,outlier,without,-0.0134
+wbm-4-33179,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4175
+wbm-4-33252,outlier,without,0.005
+wbm-4-33421,outlier,without,-0.01
+wbm-4-34162,outlier,without,0.0009
+wbm-4-34257,outlier,without,-0.0073
+wbm-4-34286,outlier,without,-0.0055
+wbm-4-34587,outlier,without,0.0027
+wbm-4-34703,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-4-34836,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0105
+wbm-4-34916,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0028
+wbm-4-34965,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0119
+wbm-4-35354,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-4-35357,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0
+wbm-4-35361,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0036
+wbm-4-35583,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-4-36085,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-4-36193,outlier,without,0.0036
+wbm-4-36212,outlier,without,0.0072
+wbm-4-36214,outlier,without,0.0034
+wbm-4-37336,outlier,without,0.0017
+wbm-4-37848,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1155
+wbm-4-37860,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1789
+wbm-4-37963,outlier,without,0.0077
+wbm-4-38134,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0758
+wbm-4-38140,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0667
+wbm-4-38175,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-4-38198,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-4-38241,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0061
+wbm-4-38261,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-4-38276,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-4-38281,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-4-38288,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-4-38309,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-4-38464,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0076
+wbm-4-39657,outlier,without,-0.0024
+wbm-4-39996,outlier,without,0.0038
+wbm-4-40291,outlier,without,0.0141
+wbm-5-373,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1391
+wbm-5-504,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-5-526,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-5-929,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1355
+wbm-5-930,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1111
+wbm-5-931,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1197
+wbm-5-1247,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2522
+wbm-5-1358,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2081
+wbm-5-1363,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1896
+wbm-5-1369,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2715
+wbm-5-1430,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2245
+wbm-5-1437,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3214
+wbm-5-1489,outlier,without,0.0019
+wbm-5-1643,outlier,without,0.0076
+wbm-5-1661,outlier,without,0.0005
+wbm-5-1863,outlier,without,-0.0036
+wbm-5-1893,outlier,without,0.0001
+wbm-5-1998,outlier,without,0.0029
+wbm-5-2013,outlier,without,-0.0003
+wbm-5-2015,outlier,without,-0.0035
+wbm-5-2017,outlier,without,-0.007
+wbm-5-2141,outlier,without,0.0091
+wbm-5-2183,outlier,without,0.0015
+wbm-5-2188,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1258
+wbm-5-2216,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2108
+wbm-5-2471,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0943
+wbm-5-2550,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0049
+wbm-5-2551,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0907
+wbm-5-2570,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-5-2571,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-5-2572,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-5-2574,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-5-2581,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-5-2594,outlier,without,-0.0095
+wbm-5-2596,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0058
+wbm-5-2616,outlier,without,-0.0223
+wbm-5-2661,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2225
+wbm-5-2676,outlier,without,-0.0065
+wbm-5-2697,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-5-3371,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-5-3658,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3057
+wbm-5-3725,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2551
+wbm-5-4086,outlier,without,0.0117
+wbm-5-4091,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-5-4109,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1834
+wbm-5-4224,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3619
+wbm-5-4454,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-5-5011,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3563
+wbm-5-5040,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-5-5057,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1291
+wbm-5-5059,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2728
+wbm-5-5060,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1814
+wbm-5-5062,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2296
+wbm-5-5066,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1683
+wbm-5-5073,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.338
+wbm-5-5085,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0134
+wbm-5-5110,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1989
+wbm-5-5118,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1313
+wbm-5-5128,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2578
+wbm-5-5141,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2462
+wbm-5-5171,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1468
+wbm-5-5183,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1408
+wbm-5-5214,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0177
+wbm-5-5245,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4266
+wbm-5-5250,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1744
+wbm-5-5254,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0089
+wbm-5-5286,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3401
+wbm-5-5364,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.14
+wbm-5-5367,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1814
+wbm-5-5416,outlier,without,0.0026
+wbm-5-6600,outlier,without,-0.0008
+wbm-5-6943,outlier,without,-0.0087
+wbm-5-7311,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2681
+wbm-5-7318,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1704
+wbm-5-7344,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2672
+wbm-5-7345,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1844
+wbm-5-7346,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2466
+wbm-5-7420,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2016
+wbm-5-7435,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0542
+wbm-5-7532,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-5-7608,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1191
+wbm-5-7610,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1635
+wbm-5-7779,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1373
+wbm-5-7814,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1679
+wbm-5-7818,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1949
+wbm-5-7842,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1709
+wbm-5-7845,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-5-7884,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1487
+wbm-5-7886,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1348
+wbm-5-7895,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1437
+wbm-5-8012,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1295
+wbm-5-8068,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0074
+wbm-5-8069,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1233
+wbm-5-8142,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3017
+wbm-5-8143,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1704
+wbm-5-8146,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1446
+wbm-5-8150,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2449
+wbm-5-8156,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1638
+wbm-5-8925,outlier,without,-0.0001
+wbm-5-9559,outlier,without,-0.0065
+wbm-5-9889,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1547
+wbm-5-10754,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-5-11160,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1819
+wbm-5-11217,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.392
+wbm-5-11589,outlier,without,0.007
+wbm-5-11597,outlier,without,0.005
+wbm-5-11628,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.265
+wbm-5-11702,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2187
+wbm-5-11781,outlier,without,-0.0054
+wbm-5-11916,outlier,without,0.0037
+wbm-5-12022,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1356
+wbm-5-12111,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1214
+wbm-5-12114,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1479
+wbm-5-12124,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1994
+wbm-5-12129,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1834
+wbm-5-12238,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1051
+wbm-5-12269,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0045
+wbm-5-12536,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-5-12588,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-5-12765,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1595
+wbm-5-12790,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0171
+wbm-5-12832,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.264
+wbm-5-12842,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2851
+wbm-5-12892,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1977
+wbm-5-12895,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1345
+wbm-5-12916,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.333
+wbm-5-12922,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.5401
+wbm-5-12972,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0038
+wbm-5-12984,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0114
+wbm-5-13008,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.103
+wbm-5-13029,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4464
+wbm-5-13032,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3628
+wbm-5-13035,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1537
+wbm-5-13065,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1973
+wbm-5-13068,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1526
+wbm-5-13082,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1877
+wbm-5-13098,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-5-13108,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-5-13133,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2225
+wbm-5-13144,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1251
+wbm-5-13177,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3136
+wbm-5-13217,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3135
+wbm-5-13304,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.128
+wbm-5-13324,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.3408
+wbm-5-13343,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-5-13376,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.125
+wbm-5-13379,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2313
+wbm-5-13437,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2239
+wbm-5-13504,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1507
+wbm-5-13570,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2694
+wbm-5-13595,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2516
+wbm-5-13731,outlier,without,0.0145
+wbm-5-14323,outlier,without,0.0015
+wbm-5-14748,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-5-14823,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0073
+wbm-5-14996,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.008
+wbm-5-15051,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0289
+wbm-5-15346,outlier,without,0.006
+wbm-5-15363,outlier,without,-0.0297
+wbm-5-15434,outlier,without,-0.0054
+wbm-5-15748,outlier,without,-0.0214
+wbm-5-15883,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-5-15905,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1979
+wbm-5-16031,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-5-16126,outlier,without,-0.0026
+wbm-5-16263,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-5-16267,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-5-16268,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0179
+wbm-5-16415,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-5-16422,outlier,without,0.0115
+wbm-5-16609,outlier,without,0.0013
+wbm-5-16640,outlier,without,0.0031
+wbm-5-16651,outlier,without,0.0013
+wbm-5-17927,outlier,without,0.0098
+wbm-5-18436,outlier,without,0.0056
+wbm-5-18437,outlier,without,0.0039
+wbm-5-18470,outlier,without,0.0125
+wbm-5-18492,outlier,without,0.0059
+wbm-5-18536,outlier,without,-0.0019
+wbm-5-18601,outlier,without,-0.0131
+wbm-5-18637,outlier,without,-0.0008
+wbm-5-18646,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.4476
+wbm-5-18746,outlier,without,-0.0002
+wbm-5-18869,outlier,without,-0.0029
+wbm-5-18952,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0104
+wbm-5-19191,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2394
+wbm-5-19263,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2311
+wbm-5-19392,outlier,without,0.0019
+wbm-5-19413,outlier,without,0.0069
+wbm-5-19415,outlier,without,0.0022
+wbm-5-19427,outlier,without,-0.0149
+wbm-5-19433,outlier,without,-0.0007
+wbm-5-19454,outlier,without,0.0092
+wbm-5-19456,outlier,without,0.0012
+wbm-5-19477,outlier,without,0.0058
+wbm-5-19548,outlier,without,-0.0009
+wbm-5-19636,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1715
+wbm-5-19637,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-5-19642,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2111
+wbm-5-19648,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-5-19649,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2815
+wbm-5-19651,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1503
+wbm-5-19701,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-5-19715,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0168
+wbm-5-19717,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-5-19837,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-5-19850,outlier,without,-0.0066
+wbm-5-19869,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0031
+wbm-5-19871,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0047
+wbm-5-19878,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0071
+wbm-5-19962,outlier,without,-0.0075
+wbm-5-19978,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-5-19989,outlier,without,-0.0028
+wbm-5-20021,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-5-20027,outlier,without,-0.0078
+wbm-5-20373,outlier,without,-0.0068
+wbm-5-20473,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2268
+wbm-5-20619,outlier,without,0.0014
+wbm-5-20622,outlier,without,0.0034
+wbm-5-20697,outlier,without,0.0293
+wbm-5-21399,outlier,without,-0.0241
+wbm-5-21443,outlier,without,-0.0035
+wbm-5-21641,outlier,without,0.001
+wbm-5-21643,outlier,without,-0.0
+wbm-5-21673,outlier,without,0.0096
+wbm-5-21736,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1758
+wbm-5-21740,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1515
+wbm-5-21745,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.2573
+wbm-5-21778,outlier,without,0.0021
+wbm-5-21955,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.1226
+wbm-5-21956,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0012
+wbm-5-22022,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.171
+wbm-5-22026,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-5-22030,outlier,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-5-22080,outlier,with Mn/Fe/Co/Cr/Ni/V,-0.122
+wbm-5-22324,outlier,without,-0.1312
+wbm-5-22977,outlier,without,-0.0209
+wbm-3-3303,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-4-1722,control,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-1-878,control,without,0.0036
+wbm-1-2703,control,without,0.0023
+wbm-1-2278,control,with Mn/Fe/Co/Cr/Ni/V,-0.0955
+wbm-2-914,control,without,0.0023
+wbm-3-3774,control,without,-0.0042
+wbm-5-369,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-4-749,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-2-2661,control,with Mn/Fe/Co/Cr/Ni/V,-0.0058
+wbm-2-2619,control,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-3-24835,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-4-2292,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-3-1898,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-5-530,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-2-2028,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-3-8714,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-4046,control,with Mn/Fe/Co/Cr/Ni/V,-0.0119
+wbm-1-4998,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-4-4463,control,with Mn/Fe/Co/Cr/Ni/V,-0.0093
+wbm-1-4458,control,without,0.0012
+wbm-2-6643,control,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-1-5638,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-1-6319,control,without,-0.0035
+wbm-3-10641,control,without,-0.0018
+wbm-2-20352,control,without,0.0052
+wbm-2-7304,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-3-74904,control,without,0.0013
+wbm-3-13369,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-1-46281,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-1-7570,control,with Mn/Fe/Co/Cr/Ni/V,0.0165
+wbm-3-12663,control,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-2-50809,control,with Mn/Fe/Co/Cr/Ni/V,-0.0293
+wbm-5-3592,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-8591,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-3-13358,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-3-13128,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-3-13357,control,with Mn/Fe/Co/Cr/Ni/V,0.0061
+wbm-3-12944,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-4-5810,control,with Mn/Fe/Co/Cr/Ni/V,-0.0029
+wbm-4-5672,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-4-5921,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-2-8581,control,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-2-8689,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-1-8127,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-49614,control,without,0.0081
+wbm-1-10578,control,without,-0.0065
+wbm-1-10865,control,without,0.0016
+wbm-1-9759,control,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-1-10002,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-2-10202,control,without,-0.0014
+wbm-2-10211,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-1-10155,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-2-10273,control,without,-0.0012
+wbm-4-6785,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-1-10401,control,with Mn/Fe/Co/Cr/Ni/V,-0.0071
+wbm-4-20822,control,with Mn/Fe/Co/Cr/Ni/V,-0.1004
+wbm-3-15066,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-3-15202,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-5-4222,control,with Mn/Fe/Co/Cr/Ni/V,-0.0112
+wbm-1-9842,control,without,-0.0051
+wbm-1-9717,control,without,0.0015
+wbm-3-14810,control,without,-0.0022
+wbm-1-10487,control,without,-0.007
+wbm-1-9852,control,without,0.0015
+wbm-1-10325,control,without,-0.0096
+wbm-3-15940,control,with Mn/Fe/Co/Cr/Ni/V,-0.0212
+wbm-2-12211,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-1-12506,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-1-12515,control,with Mn/Fe/Co/Cr/Ni/V,0.0104
+wbm-1-12507,control,with Mn/Fe/Co/Cr/Ni/V,0.0084
+wbm-1-12509,control,with Mn/Fe/Co/Cr/Ni/V,0.0107
+wbm-3-18526,control,with Mn/Fe/Co/Cr/Ni/V,-0.0526
+wbm-3-18532,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-12579,control,with Mn/Fe/Co/Cr/Ni/V,0.0129
+wbm-4-8668,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-5-5274,control,with Mn/Fe/Co/Cr/Ni/V,-0.0366
+wbm-1-12831,control,with Mn/Fe/Co/Cr/Ni/V,0.0116
+wbm-2-12834,control,with Mn/Fe/Co/Cr/Ni/V,-0.0
+wbm-1-12850,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-1-12865,control,with Mn/Fe/Co/Cr/Ni/V,0.0068
+wbm-1-12738,control,with Mn/Fe/Co/Cr/Ni/V,0.0106
+wbm-5-5025,control,with Mn/Fe/Co/Cr/Ni/V,-0.0328
+wbm-5-5271,control,with Mn/Fe/Co/Cr/Ni/V,-0.0036
+wbm-2-12778,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-5-5078,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-4-8503,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-2-12540,control,with Mn/Fe/Co/Cr/Ni/V,0.0073
+wbm-2-12561,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-2-12605,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-3-18591,control,with Mn/Fe/Co/Cr/Ni/V,-0.0175
+wbm-3-18657,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-2-12631,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-1-12616,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-1-12626,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-12673,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-4-8359,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-4-4126,control,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-2-12798,control,with Mn/Fe/Co/Cr/Ni/V,-0.0079
+wbm-1-12813,control,with Mn/Fe/Co/Cr/Ni/V,-0.0025
+wbm-1-12812,control,with Mn/Fe/Co/Cr/Ni/V,-0.0033
+wbm-3-18965,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-4-37729,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-2-12868,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-1-12499,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-3-19030,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-4-8887,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-1-12866,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-2-14233,control,without,0.0041
+wbm-3-23279,control,without,-0.0531
+wbm-1-15144,control,without,0.0048
+wbm-1-15213,control,without,0.0067
+wbm-3-23840,control,without,0.0082
+wbm-2-15548,control,without,0.0183
+wbm-5-6655,control,without,0.0144
+wbm-4-10327,control,without,-0.0173
+wbm-1-16354,control,without,0.0055
+wbm-1-25064,control,without,0.0042
+wbm-1-16677,control,without,0.0089
+wbm-2-1585,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-2-16637,control,without,0.0014
+wbm-4-12258,control,with Mn/Fe/Co/Cr/Ni/V,-0.0143
+wbm-5-7293,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-1-17464,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-1-17490,control,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-4-12453,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-2-17668,control,with Mn/Fe/Co/Cr/Ni/V,-0.007
+wbm-1-17555,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-1-17596,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-2-17385,control,with Mn/Fe/Co/Cr/Ni/V,0.0052
+wbm-4-12199,control,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-3-26638,control,with Mn/Fe/Co/Cr/Ni/V,-0.0238
+wbm-4-12027,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-4-12645,control,with Mn/Fe/Co/Cr/Ni/V,-0.0078
+wbm-4-12639,control,with Mn/Fe/Co/Cr/Ni/V,-0.0145
+wbm-3-26692,control,with Mn/Fe/Co/Cr/Ni/V,-0.0246
+wbm-1-17223,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-17230,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-2-1734,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-2-18108,control,with Mn/Fe/Co/Cr/Ni/V,0.0292
+wbm-1-17955,control,with Mn/Fe/Co/Cr/Ni/V,-0.018
+wbm-2-18225,control,with Mn/Fe/Co/Cr/Ni/V,-0.0676
+wbm-4-29002,control,with Mn/Fe/Co/Cr/Ni/V,0.0081
+wbm-1-18017,control,with Mn/Fe/Co/Cr/Ni/V,-0.0223
+wbm-1-17344,control,with Mn/Fe/Co/Cr/Ni/V,-0.0037
+wbm-2-18305,control,with Mn/Fe/Co/Cr/Ni/V,-0.0097
+wbm-3-25449,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-1-18142,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-1-17441,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-2-17041,control,with Mn/Fe/Co/Cr/Ni/V,-0.0072
+wbm-1-17715,control,with Mn/Fe/Co/Cr/Ni/V,-0.0925
+wbm-3-25386,control,with Mn/Fe/Co/Cr/Ni/V,-0.0128
+wbm-1-17831,control,with Mn/Fe/Co/Cr/Ni/V,-0.0083
+wbm-1-17845,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-2-17108,control,with Mn/Fe/Co/Cr/Ni/V,-0.0113
+wbm-4-11767,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-3-26838,control,with Mn/Fe/Co/Cr/Ni/V,-0.0418
+wbm-1-17908,control,with Mn/Fe/Co/Cr/Ni/V,-0.0512
+wbm-1-17270,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-1-17275,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-1-17383,control,with Mn/Fe/Co/Cr/Ni/V,-0.0506
+wbm-4-11927,control,with Mn/Fe/Co/Cr/Ni/V,0.0
+wbm-4-12348,control,with Mn/Fe/Co/Cr/Ni/V,-0.0142
+wbm-3-26689,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-1-18059,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-1-18114,control,with Mn/Fe/Co/Cr/Ni/V,0.0112
+wbm-1-17366,control,with Mn/Fe/Co/Cr/Ni/V,-0.0121
+wbm-1-17371,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-1-17399,control,with Mn/Fe/Co/Cr/Ni/V,-0.0086
+wbm-3-25779,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-5-7856,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-2-17427,control,with Mn/Fe/Co/Cr/Ni/V,0.011
+wbm-1-16833,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-3-25662,control,with Mn/Fe/Co/Cr/Ni/V,-0.0135
+wbm-4-11639,control,with Mn/Fe/Co/Cr/Ni/V,0.0038
+wbm-2-17238,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-3-25911,control,with Mn/Fe/Co/Cr/Ni/V,0.0
+wbm-3-66877,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-1-16866,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-1-17552,control,with Mn/Fe/Co/Cr/Ni/V,-0.0953
+wbm-1-17584,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-1-17657,control,with Mn/Fe/Co/Cr/Ni/V,-0.0117
+wbm-1-17704,control,with Mn/Fe/Co/Cr/Ni/V,0.0174
+wbm-1-17192,control,with Mn/Fe/Co/Cr/Ni/V,0.0052
+wbm-2-17920,control,with Mn/Fe/Co/Cr/Ni/V,-0.0293
+wbm-3-24566,control,with Mn/Fe/Co/Cr/Ni/V,-0.0058
+wbm-1-17820,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-1-17833,control,with Mn/Fe/Co/Cr/Ni/V,-0.0118
+wbm-3-26756,control,with Mn/Fe/Co/Cr/Ni/V,-0.0251
+wbm-3-26755,control,with Mn/Fe/Co/Cr/Ni/V,-0.0132
+wbm-4-12702,control,with Mn/Fe/Co/Cr/Ni/V,-0.0138
+wbm-1-17239,control,with Mn/Fe/Co/Cr/Ni/V,-0.1046
+wbm-1-17006,control,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-3-26805,control,with Mn/Fe/Co/Cr/Ni/V,-0.0347
+wbm-1-17338,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-4-2012,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-25241,control,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-3-24821,control,with Mn/Fe/Co/Cr/Ni/V,0.0105
+wbm-1-55799,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-1-17267,control,with Mn/Fe/Co/Cr/Ni/V,-0.0293
+wbm-2-17330,control,with Mn/Fe/Co/Cr/Ni/V,-0.0806
+wbm-5-7785,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-5-7650,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-1-17104,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-2-17026,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-3-24954,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-1-19413,control,without,0.0026
+wbm-1-20064,control,without,-0.0017
+wbm-1-880,control,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-3-32219,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-1-56777,control,without,0.0047
+wbm-3-32848,control,without,0.0046
+wbm-3-32466,control,with Mn/Fe/Co/Cr/Ni/V,-0.0144
+wbm-3-32469,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-4-15688,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-1-21305,control,without,0.0092
+wbm-1-21338,control,without,-0.0294
+wbm-1-21367,control,without,0.0081
+wbm-3-34641,control,without,0.0092
+wbm-1-22938,control,with Mn/Fe/Co/Cr/Ni/V,-0.0522
+wbm-5-10587,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-1-22573,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-1-22729,control,with Mn/Fe/Co/Cr/Ni/V,0.0017
+wbm-1-22999,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-4-17546,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-34877,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-1-24518,control,with Mn/Fe/Co/Cr/Ni/V,0.0088
+wbm-1-23552,control,with Mn/Fe/Co/Cr/Ni/V,0.0048
+wbm-1-25112,control,with Mn/Fe/Co/Cr/Ni/V,0.0133
+wbm-4-18308,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-4-18289,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-1-25171,control,with Mn/Fe/Co/Cr/Ni/V,-0.0303
+wbm-3-37117,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-3-32879,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-1-24218,control,with Mn/Fe/Co/Cr/Ni/V,-0.087
+wbm-2-24537,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-1-25490,control,with Mn/Fe/Co/Cr/Ni/V,-0.075
+wbm-2-24095,control,without,0.002
+wbm-2-24136,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-24808,control,with Mn/Fe/Co/Cr/Ni/V,-0.0036
+wbm-2-41996,control,with Mn/Fe/Co/Cr/Ni/V,-0.0091
+wbm-4-18880,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-2-24219,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-1-23492,control,without,-0.0078
+wbm-1-23498,control,without,-0.0012
+wbm-4-18306,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-1-25157,control,with Mn/Fe/Co/Cr/Ni/V,-0.0025
+wbm-1-25122,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-25320,control,without,0.0029
+wbm-3-9361,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-1-23684,control,with Mn/Fe/Co/Cr/Ni/V,0.0051
+wbm-3-68881,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-1-25514,control,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-3-74627,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-1-5398,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-4-28414,control,without,0.0032
+wbm-2-8196,control,without,0.0029
+wbm-3-56774,control,without,0.0037
+wbm-2-24781,control,without,0.0098
+wbm-2-24817,control,with Mn/Fe/Co/Cr/Ni/V,-0.0094
+wbm-5-12040,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-1-27881,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-1-28152,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-3-75379,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-1-27271,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-27249,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-1-26894,control,with Mn/Fe/Co/Cr/Ni/V,0.0106
+wbm-4-19611,control,with Mn/Fe/Co/Cr/Ni/V,-0.0083
+wbm-1-27871,control,with Mn/Fe/Co/Cr/Ni/V,0.0054
+wbm-1-28133,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-1-27294,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-28166,control,with Mn/Fe/Co/Cr/Ni/V,0.0122
+wbm-1-28717,control,without,0.0044
+wbm-1-33345,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-3-41262,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-2-27620,control,with Mn/Fe/Co/Cr/Ni/V,0.011
+wbm-4-20538,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-1-29543,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-1-29539,control,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-3-41655,control,with Mn/Fe/Co/Cr/Ni/V,-0.0055
+wbm-3-41659,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-3-41092,control,with Mn/Fe/Co/Cr/Ni/V,-0.0061
+wbm-3-41672,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-1-29046,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-1-29678,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-2-28913,control,with Mn/Fe/Co/Cr/Ni/V,-0.0482
+wbm-4-21516,control,with Mn/Fe/Co/Cr/Ni/V,-0.0132
+wbm-4-21522,control,with Mn/Fe/Co/Cr/Ni/V,-0.0215
+wbm-5-13018,control,with Mn/Fe/Co/Cr/Ni/V,-0.0072
+wbm-4-21532,control,with Mn/Fe/Co/Cr/Ni/V,-0.0149
+wbm-4-21562,control,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-4-21549,control,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-4-20947,control,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-4-22654,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-3-2156,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-2-29755,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-41440,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-3-43469,control,with Mn/Fe/Co/Cr/Ni/V,-0.0126
+wbm-3-42579,control,with Mn/Fe/Co/Cr/Ni/V,-0.1125
+wbm-5-13024,control,with Mn/Fe/Co/Cr/Ni/V,-0.0612
+wbm-4-21677,control,with Mn/Fe/Co/Cr/Ni/V,-0.0245
+wbm-3-41174,control,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-4-21680,control,with Mn/Fe/Co/Cr/Ni/V,-0.0356
+wbm-1-29891,control,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-2-28275,control,with Mn/Fe/Co/Cr/Ni/V,0.2287
+wbm-2-27874,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-4-2325,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-1-30091,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-1-29982,control,with Mn/Fe/Co/Cr/Ni/V,-0.0202
+wbm-1-5909,control,with Mn/Fe/Co/Cr/Ni/V,-0.0233
+wbm-4-21300,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-1-58466,control,with Mn/Fe/Co/Cr/Ni/V,-0.0167
+wbm-4-21873,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-3-41062,control,with Mn/Fe/Co/Cr/Ni/V,-0.0161
+wbm-2-27450,control,with Mn/Fe/Co/Cr/Ni/V,-0.0205
+wbm-2-27406,control,with Mn/Fe/Co/Cr/Ni/V,0.0076
+wbm-3-40450,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-27745,control,with Mn/Fe/Co/Cr/Ni/V,-0.0181
+wbm-2-27203,control,with Mn/Fe/Co/Cr/Ni/V,0.0
+wbm-2-27957,control,with Mn/Fe/Co/Cr/Ni/V,-0.0149
+wbm-1-29306,control,with Mn/Fe/Co/Cr/Ni/V,-0.0225
+wbm-1-29315,control,with Mn/Fe/Co/Cr/Ni/V,-0.0119
+wbm-1-29842,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-4-21650,control,with Mn/Fe/Co/Cr/Ni/V,-0.0375
+wbm-4-21733,control,with Mn/Fe/Co/Cr/Ni/V,-0.006
+wbm-3-42871,control,with Mn/Fe/Co/Cr/Ni/V,0.0073
+wbm-3-42396,control,with Mn/Fe/Co/Cr/Ni/V,-0.0064
+wbm-1-29453,control,with Mn/Fe/Co/Cr/Ni/V,0.0068
+wbm-4-21082,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-29432,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-20859,control,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-4-20992,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-3-41483,control,with Mn/Fe/Co/Cr/Ni/V,0.0118
+wbm-5-13083,control,with Mn/Fe/Co/Cr/Ni/V,0.0487
+wbm-2-27135,control,with Mn/Fe/Co/Cr/Ni/V,0.0098
+wbm-2-27624,control,with Mn/Fe/Co/Cr/Ni/V,-0.0012
+wbm-4-20528,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-1-29257,control,with Mn/Fe/Co/Cr/Ni/V,-0.0092
+wbm-1-29547,control,with Mn/Fe/Co/Cr/Ni/V,-0.0107
+wbm-2-27706,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-3-41090,control,with Mn/Fe/Co/Cr/Ni/V,-0.0099
+wbm-1-5915,control,with Mn/Fe/Co/Cr/Ni/V,-0.0123
+wbm-2-27812,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-1-29045,control,with Mn/Fe/Co/Cr/Ni/V,0.0056
+wbm-1-29585,control,with Mn/Fe/Co/Cr/Ni/V,0.0038
+wbm-3-41963,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-2-27842,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-29658,control,with Mn/Fe/Co/Cr/Ni/V,-0.0091
+wbm-1-29077,control,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-3-42212,control,with Mn/Fe/Co/Cr/Ni/V,0.0037
+wbm-3-42287,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-29091,control,with Mn/Fe/Co/Cr/Ni/V,0.0116
+wbm-1-29090,control,with Mn/Fe/Co/Cr/Ni/V,-0.0079
+wbm-3-40710,control,with Mn/Fe/Co/Cr/Ni/V,-0.0126
+wbm-2-28010,control,with Mn/Fe/Co/Cr/Ni/V,-0.0152
+wbm-4-20721,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-5-13396,control,with Mn/Fe/Co/Cr/Ni/V,0.0069
+wbm-1-29391,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-42448,control,with Mn/Fe/Co/Cr/Ni/V,0.0119
+wbm-1-29316,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-4-21576,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-2-28064,control,with Mn/Fe/Co/Cr/Ni/V,-0.0163
+wbm-2-28063,control,with Mn/Fe/Co/Cr/Ni/V,-0.0071
+wbm-3-42490,control,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-2-27302,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-3-41159,control,with Mn/Fe/Co/Cr/Ni/V,-0.0052
+wbm-1-29839,control,with Mn/Fe/Co/Cr/Ni/V,-0.0107
+wbm-5-13051,control,with Mn/Fe/Co/Cr/Ni/V,-0.0191
+wbm-2-28102,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-1-29325,control,with Mn/Fe/Co/Cr/Ni/V,-0.015
+wbm-4-21676,control,with Mn/Fe/Co/Cr/Ni/V,-0.0536
+wbm-1-29337,control,with Mn/Fe/Co/Cr/Ni/V,0.0095
+wbm-2-28196,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-2-27329,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-2-28228,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-1-53563,control,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-4-20795,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-2-28321,control,with Mn/Fe/Co/Cr/Ni/V,-0.0287
+wbm-1-30030,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-3-43058,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-3-43060,control,with Mn/Fe/Co/Cr/Ni/V,-0.0157
+wbm-3-43063,control,with Mn/Fe/Co/Cr/Ni/V,-0.0028
+wbm-5-13554,control,with Mn/Fe/Co/Cr/Ni/V,-0.0137
+wbm-3-43055,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-3-43056,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-1-29380,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-1-29231,control,with Mn/Fe/Co/Cr/Ni/V,0.0056
+wbm-3-43102,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-43107,control,with Mn/Fe/Co/Cr/Ni/V,0.0126
+wbm-3-43082,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-41069,control,with Mn/Fe/Co/Cr/Ni/V,0.0103
+wbm-5-13593,control,with Mn/Fe/Co/Cr/Ni/V,-0.0055
+wbm-5-13591,control,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-1-11812,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-2-29431,control,without,0.001
+wbm-3-43453,control,with Mn/Fe/Co/Cr/Ni/V,0.0051
+wbm-3-37431,control,with Mn/Fe/Co/Cr/Ni/V,-0.0074
+wbm-1-30547,control,with Mn/Fe/Co/Cr/Ni/V,-0.0653
+wbm-3-12661,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-4-22652,control,with Mn/Fe/Co/Cr/Ni/V,-0.0052
+wbm-2-29411,control,without,-0.0016
+wbm-1-31639,control,without,0.0048
+wbm-1-30734,control,without,0.0131
+wbm-1-31711,control,without,-0.0053
+wbm-1-32199,control,without,-0.0606
+wbm-1-32254,control,without,0.0069
+wbm-5-18205,control,without,0.0008
+wbm-1-17581,control,with Mn/Fe/Co/Cr/Ni/V,0.0087
+wbm-3-46237,control,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-1-33131,control,with Mn/Fe/Co/Cr/Ni/V,0.0098
+wbm-1-33133,control,with Mn/Fe/Co/Cr/Ni/V,-0.0026
+wbm-4-23137,control,with Mn/Fe/Co/Cr/Ni/V,0.0107
+wbm-2-30332,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-3-68738,control,without,0.0056
+wbm-4-23448,control,without,-0.0043
+wbm-1-34083,control,without,0.0038
+wbm-1-54751,control,without,-0.0064
+wbm-3-50413,control,without,0.0183
+wbm-1-17117,control,with Mn/Fe/Co/Cr/Ni/V,0.0084
+wbm-1-36985,control,without,-0.1449
+wbm-1-44343,control,without,0.0128
+wbm-1-44454,control,without,0.0045
+wbm-1-37405,control,without,0.0094
+wbm-1-39394,control,without,0.0071
+wbm-1-44575,control,without,0.0026
+wbm-1-44636,control,without,0.007
+wbm-1-44637,control,without,0.0046
+wbm-1-37801,control,without,0.0038
+wbm-1-44842,control,without,-0.0313
+wbm-1-36446,control,without,0.0115
+wbm-1-43807,control,without,-0.0158
+wbm-1-42311,control,without,0.0194
+wbm-1-38963,control,without,0.0045
+wbm-1-40965,control,without,0.0069
+wbm-3-52733,control,without,0.0082
+wbm-1-41076,control,without,0.0087
+wbm-1-37548,control,without,-0.0367
+wbm-1-37799,control,without,0.0042
+wbm-1-41169,control,without,-0.0053
+wbm-1-37731,control,without,0.0058
+wbm-2-37475,control,without,0.0091
+wbm-1-43365,control,without,0.0074
+wbm-1-44689,control,without,0.0108
+wbm-1-41412,control,without,0.0149
+wbm-2-35043,control,without,-0.0169
+wbm-1-17467,control,with Mn/Fe/Co/Cr/Ni/V,-0.0032
+wbm-1-38747,control,without,0.0027
+wbm-1-48215,control,without,-0.0039
+wbm-3-56944,control,without,0.0133
+wbm-1-41824,control,without,-0.0042
+wbm-1-37384,control,without,-0.0195
+wbm-1-41124,control,without,0.0051
+wbm-1-43019,control,without,-0.0546
+wbm-2-33880,control,without,0.0119
+wbm-1-43168,control,without,0.0151
+wbm-1-37354,control,without,0.006
+wbm-1-39729,control,without,0.0172
+wbm-3-56826,control,without,-0.0169
+wbm-1-42392,control,without,-0.0025
+wbm-3-1686,control,with Mn/Fe/Co/Cr/Ni/V,0.0038
+wbm-1-4975,control,without,0.0023
+wbm-3-32447,control,without,0.0044
+wbm-3-56771,control,without,0.0039
+wbm-3-32446,control,without,0.0043
+wbm-1-7620,control,without,0.0061
+wbm-5-1468,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-1-38308,control,without,-0.0285
+wbm-1-44241,control,without,0.0007
+wbm-5-2575,control,with Mn/Fe/Co/Cr/Ni/V,-0.0147
+wbm-4-28291,control,without,0.0107
+wbm-1-43895,control,without,-0.0134
+wbm-1-43964,control,without,-0.0019
+wbm-1-36570,control,without,0.0027
+wbm-1-44240,control,without,0.0004
+wbm-2-37140,control,without,0.0009
+wbm-4-18463,control,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-1-3318,control,without,0.0003
+wbm-1-37678,control,without,0.001
+wbm-2-33013,control,with Mn/Fe/Co/Cr/Ni/V,-0.0049
+wbm-2-16258,control,without,0.0103
+wbm-2-38656,control,with Mn/Fe/Co/Cr/Ni/V,-0.0112
+wbm-5-16417,control,with Mn/Fe/Co/Cr/Ni/V,-0.1627
+wbm-2-38502,control,with Mn/Fe/Co/Cr/Ni/V,-0.0095
+wbm-1-45745,control,with Mn/Fe/Co/Cr/Ni/V,-0.014
+wbm-1-45059,control,with Mn/Fe/Co/Cr/Ni/V,0.0017
+wbm-2-38691,control,with Mn/Fe/Co/Cr/Ni/V,-0.0428
+wbm-1-45881,control,with Mn/Fe/Co/Cr/Ni/V,-0.0534
+wbm-1-46346,control,with Mn/Fe/Co/Cr/Ni/V,-0.0076
+wbm-3-65011,control,without,-0.0044
+wbm-1-50056,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-1-48924,control,without,0.0049
+wbm-5-18671,control,without,-0.0083
+wbm-3-42754,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-2-42721,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-1-50711,control,with Mn/Fe/Co/Cr/Ni/V,0.0042
+wbm-1-50115,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-1-50819,control,without,0.0009
+wbm-3-65612,control,without,-0.0053
+wbm-1-50350,control,without,-0.0106
+wbm-1-48686,control,without,-0.0009
+wbm-2-43218,control,without,0.009
+wbm-1-49064,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-3-65117,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-3-64502,control,with Mn/Fe/Co/Cr/Ni/V,-0.0051
+wbm-2-43036,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-1-48662,control,without,-0.0033
+wbm-1-50406,control,without,-0.0043
+wbm-1-50496,control,without,-0.0034
+wbm-3-63508,control,with Mn/Fe/Co/Cr/Ni/V,-0.039
+wbm-2-43353,control,without,0.0016
+wbm-2-43131,control,without,0.0
+wbm-1-49725,control,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-1-50715,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-1-50245,control,without,0.0001
+wbm-1-49817,control,without,-0.0008
+wbm-2-43893,control,with Mn/Fe/Co/Cr/Ni/V,-0.0744
+wbm-5-18960,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-4-33494,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-4-33897,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-4-33660,control,with Mn/Fe/Co/Cr/Ni/V,0.0116
+wbm-1-53098,control,without,-0.0005
+wbm-1-52757,control,without,0.003
+wbm-2-45163,control,without,0.0186
+wbm-1-53289,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-2-47555,control,with Mn/Fe/Co/Cr/Ni/V,-0.1336
+wbm-3-69999,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-71335,control,with Mn/Fe/Co/Cr/Ni/V,-0.1221
+wbm-1-54403,control,without,0.0026
+wbm-4-12506,control,with Mn/Fe/Co/Cr/Ni/V,-0.0167
+wbm-1-53573,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-2-47569,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-3-67102,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-1-55062,control,with Mn/Fe/Co/Cr/Ni/V,0.0069
+wbm-2-45784,control,with Mn/Fe/Co/Cr/Ni/V,-0.0059
+wbm-2-48144,control,without,-0.0076
+wbm-5-20689,control,without,0.0007
+wbm-1-56993,control,without,-0.0024
+wbm-1-58278,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-1-58618,control,without,-0.0048
+wbm-1-58055,control,without,-0.0001
+wbm-1-58187,control,with Mn/Fe/Co/Cr/Ni/V,-0.0183
+wbm-5-21569,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-74434,control,with Mn/Fe/Co/Cr/Ni/V,-0.0117
+wbm-5-21746,control,with Mn/Fe/Co/Cr/Ni/V,-0.006
+wbm-1-58309,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-3-74954,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-4-38211,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-3-75629,control,with Mn/Fe/Co/Cr/Ni/V,-0.0031
+wbm-1-59111,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-1-59611,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-3-76066,control,without,0.0085
+wbm-1-60553,control,without,-0.0029
+wbm-2-52087,control,without,0.0079
+wbm-4-2376,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-2-2896,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-3-4676,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-1-1660,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-1-2692,control,without,0.0013
+wbm-3-3907,control,with Mn/Fe/Co/Cr/Ni/V,0.0121
+wbm-5-1436,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-1-2829,control,without,-0.003
+wbm-5-2668,control,without,-0.0111
+wbm-5-2698,control,with Mn/Fe/Co/Cr/Ni/V,-0.0353
+wbm-1-4597,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-9365,control,with Mn/Fe/Co/Cr/Ni/V,-0.0145
+wbm-4-4045,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-2-5445,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-3-8244,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-4-4057,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-1-4247,control,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-3-9358,control,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-2-7047,control,without,-0.0046
+wbm-1-7639,control,without,-0.0008
+wbm-1-7681,control,without,0.006
+wbm-1-28702,control,without,0.0042
+wbm-3-13380,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-3-13381,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-8598,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-1-8388,control,without,-0.0007
+wbm-3-12348,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-1-45612,control,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-3-12347,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-3-13058,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-3-13100,control,with Mn/Fe/Co/Cr/Ni/V,0.0045
+wbm-4-5485,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-4-5812,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-5-3669,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-3-13105,control,with Mn/Fe/Co/Cr/Ni/V,-0.0063
+wbm-4-5490,control,with Mn/Fe/Co/Cr/Ni/V,0.0078
+wbm-3-13122,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-2-9239,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-5917,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-4-5912,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-3-13374,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-3-12457,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-1-8844,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-2-9245,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-8128,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-3-13356,control,with Mn/Fe/Co/Cr/Ni/V,0.0054
+wbm-3-13396,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-2-9571,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-3-14752,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-3-15116,control,without,0.0046
+wbm-5-4155,control,without,-0.0062
+wbm-2-10091,control,without,0.0068
+wbm-2-10619,control,without,0.0017
+wbm-5-4207,control,with Mn/Fe/Co/Cr/Ni/V,-0.0124
+wbm-1-9793,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-1-12030,control,with Mn/Fe/Co/Cr/Ni/V,0.007
+wbm-1-11934,control,with Mn/Fe/Co/Cr/Ni/V,-0.0347
+wbm-3-16745,control,with Mn/Fe/Co/Cr/Ni/V,-0.0167
+wbm-1-12526,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-5-5125,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-4-8561,control,with Mn/Fe/Co/Cr/Ni/V,0.0099
+wbm-1-12632,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-3-18757,control,with Mn/Fe/Co/Cr/Ni/V,0.0114
+wbm-1-12743,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-1-12386,control,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-1-12833,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-1-12834,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-2-44194,control,with Mn/Fe/Co/Cr/Ni/V,0.0165
+wbm-1-12879,control,with Mn/Fe/Co/Cr/Ni/V,-0.0172
+wbm-3-18772,control,with Mn/Fe/Co/Cr/Ni/V,0.0051
+wbm-2-12753,control,with Mn/Fe/Co/Cr/Ni/V,0.0136
+wbm-3-18538,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-3-18866,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-3-44594,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-2-24118,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-4-15673,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-3-18476,control,with Mn/Fe/Co/Cr/Ni/V,0.0137
+wbm-3-18537,control,with Mn/Fe/Co/Cr/Ni/V,-0.0075
+wbm-5-5160,control,with Mn/Fe/Co/Cr/Ni/V,-0.1652
+wbm-3-18664,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-5-5205,control,with Mn/Fe/Co/Cr/Ni/V,-0.0076
+wbm-1-12663,control,with Mn/Fe/Co/Cr/Ni/V,0.0146
+wbm-4-8351,control,with Mn/Fe/Co/Cr/Ni/V,-0.0037
+wbm-4-8743,control,with Mn/Fe/Co/Cr/Ni/V,-0.029
+wbm-5-5279,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-1-12751,control,with Mn/Fe/Co/Cr/Ni/V,-0.0139
+wbm-3-18871,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-4-8361,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-2-12813,control,with Mn/Fe/Co/Cr/Ni/V,0.0037
+wbm-3-18960,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-4-8792,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-2-12821,control,with Mn/Fe/Co/Cr/Ni/V,0.0137
+wbm-1-12830,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-2-12835,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-4-8863,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-4-4663,control,with Mn/Fe/Co/Cr/Ni/V,0.0104
+wbm-5-5363,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-3-19465,control,without,0.0013
+wbm-3-19197,control,without,0.0041
+wbm-2-14203,control,without,-0.0101
+wbm-1-14097,control,without,-0.0017
+wbm-3-21468,control,without,-0.0052
+wbm-4-10319,control,without,0.0022
+wbm-4-10214,control,without,-0.0019
+wbm-4-10978,control,without,-0.022
+wbm-4-35080,control,with Mn/Fe/Co/Cr/Ni/V,0.0045
+wbm-1-25156,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-16462,control,without,0.0051
+wbm-1-2057,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-25039,control,with Mn/Fe/Co/Cr/Ni/V,0.0327
+wbm-3-26512,control,with Mn/Fe/Co/Cr/Ni/V,-0.006
+wbm-2-17996,control,with Mn/Fe/Co/Cr/Ni/V,-0.0123
+wbm-1-17220,control,with Mn/Fe/Co/Cr/Ni/V,0.0089
+wbm-3-26757,control,with Mn/Fe/Co/Cr/Ni/V,-0.0179
+wbm-1-17920,control,with Mn/Fe/Co/Cr/Ni/V,-0.122
+wbm-3-24547,control,with Mn/Fe/Co/Cr/Ni/V,-0.0095
+wbm-2-18026,control,with Mn/Fe/Co/Cr/Ni/V,-0.0137
+wbm-1-17882,control,with Mn/Fe/Co/Cr/Ni/V,0.0037
+wbm-1-17641,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-16959,control,with Mn/Fe/Co/Cr/Ni/V,-0.0059
+wbm-2-18112,control,with Mn/Fe/Co/Cr/Ni/V,-0.028
+wbm-3-25263,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-2-16962,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-4-12110,control,with Mn/Fe/Co/Cr/Ni/V,-0.0145
+wbm-4-12038,control,with Mn/Fe/Co/Cr/Ni/V,-0.0091
+wbm-3-25771,control,with Mn/Fe/Co/Cr/Ni/V,0.0305
+wbm-4-11492,control,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-5-16314,control,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-1-16864,control,with Mn/Fe/Co/Cr/Ni/V,0.0065
+wbm-2-17672,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-2-17733,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-1-16917,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-4-11647,control,with Mn/Fe/Co/Cr/Ni/V,0.0096
+wbm-5-7488,control,with Mn/Fe/Co/Cr/Ni/V,-0.0672
+wbm-4-12447,control,with Mn/Fe/Co/Cr/Ni/V,0.0081
+wbm-1-16985,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-1-17830,control,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-1-17836,control,with Mn/Fe/Co/Cr/Ni/V,-0.011
+wbm-3-26871,control,with Mn/Fe/Co/Cr/Ni/V,-0.0352
+wbm-2-16925,control,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-2-16642,control,with Mn/Fe/Co/Cr/Ni/V,-0.064
+wbm-1-18083,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-3-24885,control,with Mn/Fe/Co/Cr/Ni/V,-0.0033
+wbm-3-24894,control,with Mn/Fe/Co/Cr/Ni/V,-0.0116
+wbm-4-12877,control,with Mn/Fe/Co/Cr/Ni/V,-0.0035
+wbm-3-24879,control,with Mn/Fe/Co/Cr/Ni/V,0.0056
+wbm-4-13083,control,without,0.0078
+wbm-4-14986,control,without,-0.0038
+wbm-1-21524,control,without,0.0078
+wbm-3-32530,control,without,0.0044
+wbm-4-15625,control,with Mn/Fe/Co/Cr/Ni/V,-0.0032
+wbm-2-21921,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-1-20702,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-2-21087,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-1-22622,control,without,0.0024
+wbm-1-24848,control,with Mn/Fe/Co/Cr/Ni/V,0.0037
+wbm-2-24352,control,with Mn/Fe/Co/Cr/Ni/V,-0.0912
+wbm-1-25502,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-24867,control,with Mn/Fe/Co/Cr/Ni/V,0.0121
+wbm-2-24326,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-2-7448,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-1-25478,control,with Mn/Fe/Co/Cr/Ni/V,0.0142
+wbm-1-23683,control,with Mn/Fe/Co/Cr/Ni/V,0.0101
+wbm-4-16458,control,with Mn/Fe/Co/Cr/Ni/V,0.0065
+wbm-3-74969,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-3-37122,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-2-23992,control,without,-0.0003
+wbm-2-24913,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-3-75987,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-1-5687,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-4-19825,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-1-28147,control,with Mn/Fe/Co/Cr/Ni/V,-0.0424
+wbm-4-19831,control,with Mn/Fe/Co/Cr/Ni/V,0.0092
+wbm-3-38478,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-1-27534,control,without,-0.0002
+wbm-1-27631,control,without,0.0037
+wbm-2-536,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-2-25843,control,with Mn/Fe/Co/Cr/Ni/V,-0.0017
+wbm-4-19494,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-3-38900,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-39075,control,without,0.0049
+wbm-1-28141,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-1-28123,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-4-19842,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-26966,control,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-5-11705,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-2-26344,control,with Mn/Fe/Co/Cr/Ni/V,0.0082
+wbm-1-28143,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-2-26913,control,without,0.0138
+wbm-1-28729,control,without,0.0044
+wbm-5-12701,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-4-21189,control,with Mn/Fe/Co/Cr/Ni/V,-0.01
+wbm-3-41658,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-2-27679,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-3-41783,control,with Mn/Fe/Co/Cr/Ni/V,-0.0269
+wbm-3-41125,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-3-43023,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-45889,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-28028,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-3-42364,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-4-20725,control,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-1-29311,control,with Mn/Fe/Co/Cr/Ni/V,-0.0134
+wbm-3-42467,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-1-29822,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-29326,control,with Mn/Fe/Co/Cr/Ni/V,-0.0464
+wbm-1-29161,control,with Mn/Fe/Co/Cr/Ni/V,0.0103
+wbm-2-28191,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-2-28208,control,with Mn/Fe/Co/Cr/Ni/V,-0.0041
+wbm-4-21776,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-4-21783,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-1-30047,control,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-1-28986,control,with Mn/Fe/Co/Cr/Ni/V,-0.0271
+wbm-3-42080,control,with Mn/Fe/Co/Cr/Ni/V,0.0016
+wbm-4-21523,control,with Mn/Fe/Co/Cr/Ni/V,-0.1046
+wbm-1-29450,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-1-29500,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-29023,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-2-28061,control,with Mn/Fe/Co/Cr/Ni/V,-0.0088
+wbm-2-28909,control,with Mn/Fe/Co/Cr/Ni/V,-0.0051
+wbm-2-28181,control,with Mn/Fe/Co/Cr/Ni/V,-0.0085
+wbm-3-42968,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-2-28171,control,with Mn/Fe/Co/Cr/Ni/V,-0.1093
+wbm-1-29138,control,with Mn/Fe/Co/Cr/Ni/V,-0.0073
+wbm-1-29422,control,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-4-21063,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-10818,control,with Mn/Fe/Co/Cr/Ni/V,-0.0037
+wbm-3-40341,control,with Mn/Fe/Co/Cr/Ni/V,0.0391
+wbm-2-27578,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-1-28985,control,with Mn/Fe/Co/Cr/Ni/V,-0.0012
+wbm-3-40389,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-2-27627,control,with Mn/Fe/Co/Cr/Ni/V,-0.0095
+wbm-3-41566,control,with Mn/Fe/Co/Cr/Ni/V,-0.0129
+wbm-4-21180,control,with Mn/Fe/Co/Cr/Ni/V,-0.0131
+wbm-1-29521,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-3-41789,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-4-21258,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-2-27753,control,with Mn/Fe/Co/Cr/Ni/V,-0.0041
+wbm-4-21267,control,with Mn/Fe/Co/Cr/Ni/V,-0.0711
+wbm-4-21269,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-3-41903,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-4-21276,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-27194,control,with Mn/Fe/Co/Cr/Ni/V,0.0094
+wbm-1-29652,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-42088,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-4-21357,control,with Mn/Fe/Co/Cr/Ni/V,0.0056
+wbm-1-29641,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-2-27868,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-1-29693,control,with Mn/Fe/Co/Cr/Ni/V,-0.0067
+wbm-4-21012,control,with Mn/Fe/Co/Cr/Ni/V,0.0148
+wbm-2-27930,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-1-29778,control,with Mn/Fe/Co/Cr/Ni/V,-0.0094
+wbm-1-29790,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-4-21518,control,with Mn/Fe/Co/Cr/Ni/V,-0.0156
+wbm-1-29806,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-3-42479,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-29313,control,with Mn/Fe/Co/Cr/Ni/V,-0.0012
+wbm-4-21544,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-3-41971,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-3-42596,control,with Mn/Fe/Co/Cr/Ni/V,-0.0101
+wbm-3-42670,control,with Mn/Fe/Co/Cr/Ni/V,0.0129
+wbm-4-21781,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-3-40966,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-40993,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-1-10148,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-2-28306,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-1-29397,control,with Mn/Fe/Co/Cr/Ni/V,-0.0655
+wbm-1-30038,control,with Mn/Fe/Co/Cr/Ni/V,0.0088
+wbm-4-21836,control,with Mn/Fe/Co/Cr/Ni/V,0.0145
+wbm-1-29217,control,with Mn/Fe/Co/Cr/Ni/V,0.0086
+wbm-1-30055,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-1-30059,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-3-41297,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-3-43115,control,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-3-43118,control,with Mn/Fe/Co/Cr/Ni/V,0.019
+wbm-1-29241,control,with Mn/Fe/Co/Cr/Ni/V,0.0202
+wbm-2-29672,control,without,-0.0131
+wbm-1-20033,control,without,-0.0006
+wbm-1-30859,control,without,0.015
+wbm-1-32289,control,without,0.0029
+wbm-2-22505,control,without,0.0072
+wbm-4-22496,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-1-31967,control,without,-0.0029
+wbm-1-15249,control,without,0.0105
+wbm-2-29750,control,without,0.0098
+wbm-1-30419,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-3-46497,control,with Mn/Fe/Co/Cr/Ni/V,0.0095
+wbm-1-33676,control,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-3-45776,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-1-33648,control,without,0.003
+wbm-2-30823,control,without,-0.0101
+wbm-1-35967,control,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-1-38232,control,without,0.0081
+wbm-1-38231,control,without,0.0087
+wbm-3-54824,control,without,-0.0036
+wbm-3-51042,control,without,-0.0096
+wbm-2-34442,control,without,0.0131
+wbm-1-37681,control,without,0.0143
+wbm-1-21781,control,without,-0.0012
+wbm-3-51785,control,without,-0.0059
+wbm-1-42084,control,without,0.0116
+wbm-2-35141,control,without,0.0066
+wbm-3-33084,control,without,-0.0027
+wbm-1-41183,control,without,0.0228
+wbm-1-44720,control,without,-0.0203
+wbm-2-22893,control,without,0.002
+wbm-3-42422,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-4-23134,control,with Mn/Fe/Co/Cr/Ni/V,-0.0027
+wbm-3-42421,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-1-40340,control,without,0.0125
+wbm-1-40487,control,without,0.0029
+wbm-2-37057,control,without,-0.0284
+wbm-1-44213,control,without,0.0122
+wbm-1-44288,control,without,-0.0335
+wbm-5-15191,control,without,-0.0184
+wbm-1-45902,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-2-37813,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-1-44894,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-1-45312,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-2-38649,control,with Mn/Fe/Co/Cr/Ni/V,0.0048
+wbm-1-45895,control,with Mn/Fe/Co/Cr/Ni/V,-0.0128
+wbm-1-45899,control,with Mn/Fe/Co/Cr/Ni/V,-0.0094
+wbm-1-7497,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-3-58774,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-3-60787,control,without,-0.0006
+wbm-3-61516,control,without,-0.0049
+wbm-3-62280,control,without,-0.0019
+wbm-4-31261,control,without,-0.0216
+wbm-1-49991,control,without,0.0088
+wbm-3-65010,control,without,-0.0004
+wbm-1-49630,control,without,-0.002
+wbm-1-49634,control,without,-0.0009
+wbm-1-49699,control,with Mn/Fe/Co/Cr/Ni/V,-0.0106
+wbm-1-50225,control,without,0.0057
+wbm-1-50655,control,without,0.0062
+wbm-5-18643,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-5-18505,control,with Mn/Fe/Co/Cr/Ni/V,-0.021
+wbm-1-48836,control,without,-0.0021
+wbm-1-50669,control,without,-0.0048
+wbm-3-63698,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-1-50728,control,with Mn/Fe/Co/Cr/Ni/V,-0.0084
+wbm-5-18537,control,without,0.003
+wbm-4-33485,control,without,-0.0044
+wbm-1-51670,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-51677,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-4-33895,control,with Mn/Fe/Co/Cr/Ni/V,-0.0104
+wbm-3-66840,control,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-2-44256,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-52276,control,without,-0.001
+wbm-1-52990,control,without,0.0211
+wbm-4-14545,control,without,0.0075
+wbm-1-52930,control,without,0.0099
+wbm-3-68208,control,without,0.0105
+wbm-3-68201,control,without,0.0007
+wbm-3-71333,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-2-45775,control,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-1-55081,control,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-2-45372,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-34700,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-1-54632,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-4-34706,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-1-54753,control,without,-0.0048
+wbm-5-20013,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-3-69571,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-3-71240,control,with Mn/Fe/Co/Cr/Ni/V,-0.0111
+wbm-3-68885,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-3-71325,control,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-1-55042,control,with Mn/Fe/Co/Cr/Ni/V,-0.0151
+wbm-2-46691,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-1-55076,control,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-1-55054,control,with Mn/Fe/Co/Cr/Ni/V,-0.0143
+wbm-4-35924,control,without,-0.0097
+wbm-3-72080,control,without,-0.007
+wbm-2-48185,control,without,-0.0062
+wbm-2-2082,control,without,0.0038
+wbm-3-69273,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-1-55877,control,with Mn/Fe/Co/Cr/Ni/V,-0.008
+wbm-1-58343,control,without,-0.0032
+wbm-1-58288,control,with Mn/Fe/Co/Cr/Ni/V,-0.0079
+wbm-1-58332,control,without,-0.0037
+wbm-5-22100,control,with Mn/Fe/Co/Cr/Ni/V,-0.032
+wbm-3-75894,control,with Mn/Fe/Co/Cr/Ni/V,-0.0674
+wbm-3-75574,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-1-59295,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-2-50660,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-75986,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-2-52241,control,without,-0.0129
+wbm-4-40004,control,without,0.0051
+wbm-3-611,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-3-4239,control,without,0.0012
+wbm-1-2376,control,with Mn/Fe/Co/Cr/Ni/V,0.0042
+wbm-1-2772,control,without,0.004
+wbm-3-5617,control,without,-0.0034
+wbm-5-229,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-22995,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-2-1782,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-2-3065,control,without,-0.0019
+wbm-5-153,control,without,0.003
+wbm-3-3653,control,with Mn/Fe/Co/Cr/Ni/V,-0.006
+wbm-4-732,control,without,-0.0003
+wbm-3-2563,control,without,0.0087
+wbm-4-448,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-2-2129,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-1-30709,control,without,0.0016
+wbm-1-957,control,without,0.0046
+wbm-2-3548,control,without,0.0001
+wbm-4-3285,control,without,0.0043
+wbm-2-4203,control,without,-0.0083
+wbm-3-6791,control,without,-0.0014
+wbm-4-4252,control,without,-0.0125
+wbm-2-5435,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-3-59187,control,without,0.0062
+wbm-3-2330,control,without,0.0011
+wbm-3-8520,control,without,-0.0039
+wbm-3-1896,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-3-36381,control,without,-0.0047
+wbm-2-5429,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-3-9166,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-1-7501,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-4-4065,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-2-5449,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-4-4833,control,without,-0.0034
+wbm-4-17635,control,without,0.0125
+wbm-1-7637,control,without,-0.0103
+wbm-2-49300,control,without,0.0023
+wbm-1-8498,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-2-8881,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-1-8834,control,with Mn/Fe/Co/Cr/Ni/V,-0.0025
+wbm-3-27323,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-3-13367,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-2-9228,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-1-8065,control,without,-0.0016
+wbm-3-12928,control,with Mn/Fe/Co/Cr/Ni/V,0.0062
+wbm-4-5462,control,with Mn/Fe/Co/Cr/Ni/V,0.0073
+wbm-2-8876,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-4-5806,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-3-12394,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-1-8617,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-4-5491,control,with Mn/Fe/Co/Cr/Ni/V,0.0278
+wbm-5-3470,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-3-12421,control,without,-0.0019
+wbm-1-42702,control,without,0.0088
+wbm-3-12464,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-2-9233,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-4-5924,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-1-33342,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-3-12475,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-1-8824,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-1-8837,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-3-13359,control,with Mn/Fe/Co/Cr/Ni/V,-0.0941
+wbm-4-5533,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-4-5538,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-4-5938,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-8167,control,without,-0.0041
+wbm-2-7318,control,without,0.0015
+wbm-4-21042,control,with Mn/Fe/Co/Cr/Ni/V,0.0082
+wbm-2-10518,control,without,0.001
+wbm-1-10742,control,without,-0.0049
+wbm-1-9794,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-3-17017,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-2-12574,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-3-18612,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-2-12694,control,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-4-8356,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-5-5280,control,with Mn/Fe/Co/Cr/Ni/V,0.0115
+wbm-1-12824,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-3-19014,control,with Mn/Fe/Co/Cr/Ni/V,0.0068
+wbm-3-19005,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-1-12862,control,with Mn/Fe/Co/Cr/Ni/V,0.012
+wbm-1-12416,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-3-18351,control,with Mn/Fe/Co/Cr/Ni/V,0.0084
+wbm-5-5100,control,with Mn/Fe/Co/Cr/Ni/V,-0.0051
+wbm-2-12495,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-4-15819,control,with Mn/Fe/Co/Cr/Ni/V,0.0056
+wbm-4-8892,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-4-8355,control,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-3-19095,control,with Mn/Fe/Co/Cr/Ni/V,0.0229
+wbm-2-12789,control,with Mn/Fe/Co/Cr/Ni/V,0.0075
+wbm-3-18448,control,with Mn/Fe/Co/Cr/Ni/V,-0.0063
+wbm-5-5081,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-3-18455,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-4-8467,control,with Mn/Fe/Co/Cr/Ni/V,0.0064
+wbm-2-12539,control,with Mn/Fe/Co/Cr/Ni/V,0.0193
+wbm-4-8528,control,with Mn/Fe/Co/Cr/Ni/V,0.0118
+wbm-4-8553,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-3-18590,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-18585,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-3-18576,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-3-18126,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-5-5007,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-5965,control,with Mn/Fe/Co/Cr/Ni/V,-0.0874
+wbm-2-12737,control,with Mn/Fe/Co/Cr/Ni/V,0.003
+wbm-3-18204,control,with Mn/Fe/Co/Cr/Ni/V,-0.0756
+wbm-3-18993,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-3-18418,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-5-5315,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-3-18386,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-2-12419,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-2-12841,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-2-12867,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-1-12500,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-2-12878,control,with Mn/Fe/Co/Cr/Ni/V,0.009
+wbm-3-18263,control,with Mn/Fe/Co/Cr/Ni/V,0.0086
+wbm-3-18422,control,with Mn/Fe/Co/Cr/Ni/V,0.0093
+wbm-3-20754,control,without,0.0029
+wbm-5-5777,control,without,-0.0015
+wbm-2-14235,control,without,0.0025
+wbm-1-14331,control,without,-0.0081
+wbm-2-14703,control,without,0.0005
+wbm-1-5079,control,with Mn/Fe/Co/Cr/Ni/V,0.0135
+wbm-1-30029,control,with Mn/Fe/Co/Cr/Ni/V,-0.0164
+wbm-1-15444,control,without,0.0048
+wbm-5-6221,control,without,0.0027
+wbm-1-16868,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-3-25143,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-3-25542,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-27080,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-27234,control,with Mn/Fe/Co/Cr/Ni/V,0.0132
+wbm-3-25894,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-4-5829,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-2-23721,control,with Mn/Fe/Co/Cr/Ni/V,0.0091
+wbm-4-11998,control,with Mn/Fe/Co/Cr/Ni/V,-0.0034
+wbm-2-16886,control,with Mn/Fe/Co/Cr/Ni/V,-0.0256
+wbm-4-11751,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-3-26883,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-2-2663,control,with Mn/Fe/Co/Cr/Ni/V,-0.0105
+wbm-5-8212,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-3-24895,control,with Mn/Fe/Co/Cr/Ni/V,-0.0103
+wbm-1-16853,control,with Mn/Fe/Co/Cr/Ni/V,-0.0026
+wbm-1-17505,control,with Mn/Fe/Co/Cr/Ni/V,-0.0073
+wbm-2-17382,control,with Mn/Fe/Co/Cr/Ni/V,-0.0703
+wbm-3-24117,control,with Mn/Fe/Co/Cr/Ni/V,0.0094
+wbm-3-25904,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-1-17165,control,with Mn/Fe/Co/Cr/Ni/V,-0.0859
+wbm-4-12341,control,with Mn/Fe/Co/Cr/Ni/V,-0.0109
+wbm-2-17849,control,with Mn/Fe/Co/Cr/Ni/V,-0.0146
+wbm-1-17844,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-5-7574,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-2-18078,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-1-17016,control,with Mn/Fe/Co/Cr/Ni/V,-0.0116
+wbm-4-32985,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-4-12061,control,with Mn/Fe/Co/Cr/Ni/V,-0.0094
+wbm-1-17984,control,with Mn/Fe/Co/Cr/Ni/V,-0.0478
+wbm-2-17304,control,with Mn/Fe/Co/Cr/Ni/V,-0.0276
+wbm-1-17277,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-4-11841,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-4-11843,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-3-25282,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-1-18791,control,without,0.0028
+wbm-4-15885,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-3-32746,control,without,0.0066
+wbm-4-15679,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-2-21687,control,with Mn/Fe/Co/Cr/Ni/V,0.0045
+wbm-3-14991,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-3-33277,control,with Mn/Fe/Co/Cr/Ni/V,0.0047
+wbm-2-4761,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-1-8110,control,without,-0.0039
+wbm-2-23446,control,without,0.0001
+wbm-1-22821,control,without,-0.0086
+wbm-2-23204,control,with Mn/Fe/Co/Cr/Ni/V,-0.0078
+wbm-1-22913,control,without,-0.0029
+wbm-2-14620,control,without,0.0008
+wbm-2-23330,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-3-35499,control,without,0.005
+wbm-4-17794,control,without,0.0035
+wbm-3-36009,control,with Mn/Fe/Co/Cr/Ni/V,0.0125
+wbm-1-23562,control,with Mn/Fe/Co/Cr/Ni/V,-0.0598
+wbm-1-23625,control,without,0.0046
+wbm-3-13393,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-12061,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-1-23719,control,without,0.0002
+wbm-2-26698,control,without,0.001
+wbm-3-39903,control,without,-0.0
+wbm-3-38574,control,without,0.0147
+wbm-4-18881,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-3-8245,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-1-12790,control,with Mn/Fe/Co/Cr/Ni/V,-0.0088
+wbm-4-5461,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-4-19504,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-2-38363,control,with Mn/Fe/Co/Cr/Ni/V,-0.0059
+wbm-3-39322,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-1-26967,control,with Mn/Fe/Co/Cr/Ni/V,0.0069
+wbm-4-18991,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-3-38064,control,without,0.0019
+wbm-1-28592,control,without,0.0056
+wbm-1-29248,control,with Mn/Fe/Co/Cr/Ni/V,-0.0171
+wbm-1-29250,control,with Mn/Fe/Co/Cr/Ni/V,0.0045
+wbm-1-29251,control,with Mn/Fe/Co/Cr/Ni/V,-0.0138
+wbm-3-41313,control,with Mn/Fe/Co/Cr/Ni/V,-0.1785
+wbm-4-21179,control,with Mn/Fe/Co/Cr/Ni/V,-0.0123
+wbm-5-13152,control,with Mn/Fe/Co/Cr/Ni/V,-0.0132
+wbm-2-27758,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-1-29569,control,with Mn/Fe/Co/Cr/Ni/V,-0.0146
+wbm-4-21312,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-3-42138,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-4-21342,control,with Mn/Fe/Co/Cr/Ni/V,-0.0086
+wbm-3-42019,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-27887,control,with Mn/Fe/Co/Cr/Ni/V,-0.0028
+wbm-1-6088,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-4-20715,control,with Mn/Fe/Co/Cr/Ni/V,-0.0005
+wbm-2-28033,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-2-28006,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-5-12905,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-4-21030,control,with Mn/Fe/Co/Cr/Ni/V,-0.008
+wbm-3-40722,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-2-28119,control,with Mn/Fe/Co/Cr/Ni/V,-0.0807
+wbm-2-28219,control,with Mn/Fe/Co/Cr/Ni/V,-0.0041
+wbm-2-21699,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-3-42794,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-3-42862,control,with Mn/Fe/Co/Cr/Ni/V,0.0157
+wbm-3-42908,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-42910,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-3-40974,control,with Mn/Fe/Co/Cr/Ni/V,-0.011
+wbm-4-20970,control,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-2-27371,control,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-1-29009,control,with Mn/Fe/Co/Cr/Ni/V,-0.0075
+wbm-4-21196,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-3-42155,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-2-27311,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-5-13027,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-4-21553,control,with Mn/Fe/Co/Cr/Ni/V,-0.0121
+wbm-3-41306,control,with Mn/Fe/Co/Cr/Ni/V,0.0905
+wbm-4-21780,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-43062,control,with Mn/Fe/Co/Cr/Ni/V,-0.0123
+wbm-4-21872,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-4-21039,control,with Mn/Fe/Co/Cr/Ni/V,0.0082
+wbm-3-42669,control,with Mn/Fe/Co/Cr/Ni/V,0.0102
+wbm-1-29434,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-2-27568,control,with Mn/Fe/Co/Cr/Ni/V,0.0065
+wbm-2-27611,control,with Mn/Fe/Co/Cr/Ni/V,0.011
+wbm-1-28990,control,with Mn/Fe/Co/Cr/Ni/V,0.0112
+wbm-4-21095,control,with Mn/Fe/Co/Cr/Ni/V,0.0193
+wbm-1-28991,control,with Mn/Fe/Co/Cr/Ni/V,0.0155
+wbm-3-41076,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-1-28997,control,with Mn/Fe/Co/Cr/Ni/V,0.0079
+wbm-3-41607,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-3-41617,control,with Mn/Fe/Co/Cr/Ni/V,-0.0067
+wbm-3-41206,control,with Mn/Fe/Co/Cr/Ni/V,-0.0093
+wbm-3-40509,control,with Mn/Fe/Co/Cr/Ni/V,-0.0053
+wbm-3-41829,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-3-41807,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-2-27178,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-3-71268,control,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-1-29720,control,with Mn/Fe/Co/Cr/Ni/V,-0.0124
+wbm-3-46499,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-1-29802,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-2-28054,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-4-21567,control,with Mn/Fe/Co/Cr/Ni/V,0.0074
+wbm-4-21543,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-2-27281,control,with Mn/Fe/Co/Cr/Ni/V,0.009
+wbm-2-27476,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-42671,control,with Mn/Fe/Co/Cr/Ni/V,0.0115
+wbm-4-21685,control,with Mn/Fe/Co/Cr/Ni/V,-0.0081
+wbm-1-29911,control,with Mn/Fe/Co/Cr/Ni/V,0.0054
+wbm-3-12059,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-3-32470,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-3-40940,control,with Mn/Fe/Co/Cr/Ni/V,0.0069
+wbm-2-27356,control,with Mn/Fe/Co/Cr/Ni/V,0.0057
+wbm-3-42918,control,with Mn/Fe/Co/Cr/Ni/V,0.0048
+wbm-3-42922,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-42930,control,with Mn/Fe/Co/Cr/Ni/V,0.005
+wbm-4-20783,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-3-40970,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-3-42914,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-4-21069,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-2-28333,control,with Mn/Fe/Co/Cr/Ni/V,0.0082
+wbm-3-43064,control,with Mn/Fe/Co/Cr/Ni/V,0.0067
+wbm-1-30048,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-5-13588,control,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-1-30117,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-3481,control,without,-0.0035
+wbm-3-44158,control,without,0.0108
+wbm-1-30364,control,without,0.0079
+wbm-1-25470,control,with Mn/Fe/Co/Cr/Ni/V,0.0054
+wbm-2-28644,control,without,0.0102
+wbm-4-9121,control,without,-0.0026
+wbm-1-31966,control,without,-0.003
+wbm-5-13948,control,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-3-75958,control,with Mn/Fe/Co/Cr/Ni/V,0.0
+wbm-3-40235,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-2-38499,control,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-3-45768,control,without,-0.0003
+wbm-4-23330,control,without,-0.0041
+wbm-5-14306,control,without,-0.0029
+wbm-3-47014,control,without,0.0017
+wbm-1-34173,control,without,0.002
+wbm-1-36212,control,with Mn/Fe/Co/Cr/Ni/V,0.004
+wbm-1-35387,control,with Mn/Fe/Co/Cr/Ni/V,0.0
+wbm-1-34413,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-35951,control,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-3-48042,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-1-38010,control,without,0.0074
+wbm-3-37569,control,without,0.0025
+wbm-1-4447,control,without,0.0128
+wbm-2-37528,control,without,0.0
+wbm-4-18316,control,with Mn/Fe/Co/Cr/Ni/V,-0.0029
+wbm-2-34784,control,without,0.0034
+wbm-1-44827,control,without,-0.0094
+wbm-3-50788,control,without,0.0066
+wbm-2-5428,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-4-17355,control,with Mn/Fe/Co/Cr/Ni/V,-0.007
+wbm-2-35627,control,without,0.0106
+wbm-3-36475,control,without,-0.0015
+wbm-2-35129,control,without,-0.0369
+wbm-2-19834,control,without,0.0066
+wbm-3-56515,control,without,0.0146
+wbm-4-2742,control,without,0.0001
+wbm-1-44684,control,without,0.007
+wbm-1-39940,control,without,-0.0057
+wbm-3-55527,control,without,-0.045
+wbm-2-30740,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-2-12603,control,with Mn/Fe/Co/Cr/Ni/V,-0.0096
+wbm-3-37063,control,with Mn/Fe/Co/Cr/Ni/V,0.0036
+wbm-2-23293,control,without,0.0011
+wbm-1-43794,control,without,0.0044
+wbm-1-44285,control,without,-0.0368
+wbm-4-28455,control,without,0.004
+wbm-1-44397,control,without,0.0058
+wbm-3-56285,control,without,0.0085
+wbm-2-37390,control,without,0.0077
+wbm-3-57422,control,without,-0.0234
+wbm-1-45460,control,without,0.0143
+wbm-4-28668,control,without,-0.0016
+wbm-5-16335,control,without,0.0071
+wbm-1-45815,control,without,-0.0013
+wbm-2-39268,control,without,0.0001
+wbm-2-39344,control,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-3-58466,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-3-59119,control,without,0.0037
+wbm-1-46337,control,without,0.0026
+wbm-1-45193,control,without,0.002
+wbm-3-61005,control,without,-0.0024
+wbm-2-42444,control,without,-0.002
+wbm-2-42988,control,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-1-50629,control,without,0.0181
+wbm-2-42139,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-42140,control,with Mn/Fe/Co/Cr/Ni/V,-0.008
+wbm-3-65135,control,with Mn/Fe/Co/Cr/Ni/V,-0.0025
+wbm-2-42201,control,without,-0.015
+wbm-1-50794,control,without,0.0078
+wbm-1-49376,control,without,0.0035
+wbm-1-50901,control,without,-0.0125
+wbm-2-43539,control,without,-0.012
+wbm-5-18484,control,without,-0.0019
+wbm-3-65345,control,without,0.0014
+wbm-1-16060,control,without,0.0117
+wbm-2-7422,control,without,-0.0049
+wbm-1-49843,control,without,0.0003
+wbm-3-65320,control,without,0.0007
+wbm-3-63894,control,without,0.0115
+wbm-2-42357,control,without,0.0013
+wbm-1-49732,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-4-33066,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-1-49251,control,without,-0.0182
+wbm-5-18760,control,without,-0.0072
+wbm-1-50963,control,without,0.0061
+wbm-3-65623,control,without,0.0244
+wbm-1-51463,control,without,0.0001
+wbm-1-51234,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-1-51245,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-3-67304,control,without,-0.0284
+wbm-2-45160,control,without,0.0071
+wbm-4-34271,control,without,0.006
+wbm-1-53033,control,without,-0.0008
+wbm-1-53094,control,without,0.0131
+wbm-3-7922,control,without,0.0089
+wbm-3-68151,control,without,-0.0006
+wbm-4-34486,control,without,0.0026
+wbm-4-35732,control,with Mn/Fe/Co/Cr/Ni/V,-0.0195
+wbm-3-68724,control,without,0.0012
+wbm-1-53557,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-3-71303,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-4-36366,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-5-19846,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-2-48108,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-4-34831,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-5-19707,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-68876,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-1-55080,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-1-55125,control,without,-0.0016
+wbm-1-55159,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-4-35010,control,without,-0.0098
+wbm-1-49819,control,without,0.0006
+wbm-3-70126,control,without,-0.0097
+wbm-1-53856,control,without,0.0013
+wbm-3-72120,control,without,-0.0043
+wbm-1-55884,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-56474,control,without,0.0001
+wbm-1-56992,control,without,0.0059
+wbm-2-49760,control,without,0.0026
+wbm-1-57476,control,without,0.0064
+wbm-1-58459,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-2-50020,control,without,-0.0039
+wbm-3-74618,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-3-74962,control,with Mn/Fe/Co/Cr/Ni/V,-0.0107
+wbm-4-37965,control,without,0.0002
+wbm-5-22152,control,with Mn/Fe/Co/Cr/Ni/V,-0.0111
+wbm-1-55883,control,with Mn/Fe/Co/Cr/Ni/V,-0.0033
+wbm-5-22029,control,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-1-59173,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-4-38184,control,with Mn/Fe/Co/Cr/Ni/V,-0.0052
+wbm-5-22374,control,without,0.0038
+wbm-1-59915,control,without,-0.0066
+wbm-1-60678,control,without,0.0023
+wbm-1-60801,control,without,0.0078
+wbm-1-61047,control,without,0.002
+wbm-1-61161,control,without,0.0055
+wbm-1-7566,control,without,-0.0016
+wbm-3-77317,control,without,0.0021
+wbm-2-52668,control,without,0.0023
+wbm-3-79054,control,without,0.0059
+wbm-3-346,control,without,-0.0034
+wbm-2-80,control,without,0.0087
+wbm-5-1367,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-1-656,control,with Mn/Fe/Co/Cr/Ni/V,0.0059
+wbm-1-3125,control,without,-0.0028
+wbm-1-637,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-1682,control,with Mn/Fe/Co/Cr/Ni/V,-0.0022
+wbm-4-864,control,without,0.0015
+wbm-3-4923,control,without,0.0074
+wbm-3-6257,control,without,-0.0009
+wbm-3-5945,control,without,-0.0026
+wbm-1-3782,control,without,0.0012
+wbm-1-3886,control,without,0.0078
+wbm-5-2541,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-5-2573,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-5-2578,control,with Mn/Fe/Co/Cr/Ni/V,-0.0072
+wbm-4-3714,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-5-2366,control,without,0.0031
+wbm-5-2226,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-1-54313,control,without,0.0008
+wbm-3-7150,control,with Mn/Fe/Co/Cr/Ni/V,-0.0114
+wbm-5-2191,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-6138,control,without,0.0003
+wbm-3-13118,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-3-13363,control,with Mn/Fe/Co/Cr/Ni/V,0.012
+wbm-3-13365,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-3-13360,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-3-13388,control,with Mn/Fe/Co/Cr/Ni/V,0.0054
+wbm-2-10768,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-3-14914,control,without,-0.0085
+wbm-1-10197,control,without,0.0059
+wbm-2-6443,control,with Mn/Fe/Co/Cr/Ni/V,0.0017
+wbm-1-11395,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-8009,control,with Mn/Fe/Co/Cr/Ni/V,-0.031
+wbm-1-11189,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-2-11308,control,with Mn/Fe/Co/Cr/Ni/V,0.0044
+wbm-3-18470,control,with Mn/Fe/Co/Cr/Ni/V,0.0128
+wbm-1-12534,control,with Mn/Fe/Co/Cr/Ni/V,0.0137
+wbm-2-12758,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-3-18155,control,with Mn/Fe/Co/Cr/Ni/V,-0.0109
+wbm-5-4992,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-4-8716,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-1-33086,control,with Mn/Fe/Co/Cr/Ni/V,0.0158
+wbm-5-5034,control,with Mn/Fe/Co/Cr/Ni/V,-0.0016
+wbm-2-28225,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-28935,control,without,-0.0361
+wbm-3-39003,control,without,-0.0037
+wbm-5-6935,control,without,-0.0156
+wbm-2-15106,control,without,0.0042
+wbm-1-16355,control,without,0.004
+wbm-4-11142,control,without,0.0007
+wbm-1-16372,control,without,-0.016
+wbm-2-15295,control,without,0.0047
+wbm-3-44938,control,with Mn/Fe/Co/Cr/Ni/V,-0.0086
+wbm-1-51179,control,with Mn/Fe/Co/Cr/Ni/V,-0.0642
+wbm-5-7854,control,with Mn/Fe/Co/Cr/Ni/V,-0.0052
+wbm-4-12298,control,with Mn/Fe/Co/Cr/Ni/V,-0.0023
+wbm-3-25821,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-2-17497,control,with Mn/Fe/Co/Cr/Ni/V,-0.0845
+wbm-2-17289,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-2-17494,control,with Mn/Fe/Co/Cr/Ni/V,-0.0071
+wbm-4-12266,control,with Mn/Fe/Co/Cr/Ni/V,-0.0157
+wbm-3-27052,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-1-17281,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-5-8592,control,without,0.008
+wbm-3-28423,control,without,0.0009
+wbm-2-19079,control,without,-0.0061
+wbm-2-19960,control,without,0.0067
+wbm-2-19889,control,without,-0.0091
+wbm-1-21203,control,with Mn/Fe/Co/Cr/Ni/V,-0.0621
+wbm-1-21084,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-1-22362,control,without,-0.0051
+wbm-4-17265,control,without,0.0122
+wbm-1-25421,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-1-25743,control,without,-0.0075
+wbm-5-11729,control,with Mn/Fe/Co/Cr/Ni/V,0.0034
+wbm-3-39536,control,without,0.0044
+wbm-4-20166,control,without,0.0092
+wbm-4-18879,control,with Mn/Fe/Co/Cr/Ni/V,0.0112
+wbm-4-18900,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-2-25271,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-3-39299,control,with Mn/Fe/Co/Cr/Ni/V,0.01
+wbm-5-12774,control,with Mn/Fe/Co/Cr/Ni/V,-0.0003
+wbm-3-40441,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-2-27720,control,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-1-29513,control,with Mn/Fe/Co/Cr/Ni/V,-0.0199
+wbm-4-21310,control,with Mn/Fe/Co/Cr/Ni/V,-0.0033
+wbm-1-29582,control,with Mn/Fe/Co/Cr/Ni/V,0.0061
+wbm-3-42086,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-3-40790,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-4-21610,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-4-20744,control,with Mn/Fe/Co/Cr/Ni/V,0.0017
+wbm-4-21690,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-1-29947,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-3-42907,control,with Mn/Fe/Co/Cr/Ni/V,0.0033
+wbm-3-4636,control,with Mn/Fe/Co/Cr/Ni/V,-0.0048
+wbm-3-41192,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-3-43114,control,with Mn/Fe/Co/Cr/Ni/V,-0.0487
+wbm-5-13131,control,with Mn/Fe/Co/Cr/Ni/V,-0.0075
+wbm-5-12752,control,with Mn/Fe/Co/Cr/Ni/V,-0.0026
+wbm-3-41475,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-1-28999,control,with Mn/Fe/Co/Cr/Ni/V,0.0104
+wbm-4-21270,control,with Mn/Fe/Co/Cr/Ni/V,0.0009
+wbm-3-41780,control,with Mn/Fe/Co/Cr/Ni/V,0.1102
+wbm-4-20579,control,with Mn/Fe/Co/Cr/Ni/V,-0.011
+wbm-1-4281,control,with Mn/Fe/Co/Cr/Ni/V,-0.0031
+wbm-2-28062,control,with Mn/Fe/Co/Cr/Ni/V,-0.0066
+wbm-4-21679,control,with Mn/Fe/Co/Cr/Ni/V,-0.0141
+wbm-4-20779,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-2-27374,control,with Mn/Fe/Co/Cr/Ni/V,-0.067
+wbm-3-43068,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-2-28364,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-5-13722,control,with Mn/Fe/Co/Cr/Ni/V,-0.0155
+wbm-2-30885,control,without,0.0005
+wbm-3-47054,control,without,0.0001
+wbm-3-47065,control,without,-0.0026
+wbm-1-34048,control,without,0.0001
+wbm-1-35196,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-1-35219,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-3-49149,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-2-31985,control,with Mn/Fe/Co/Cr/Ni/V,-0.0136
+wbm-5-14713,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-3-51706,control,without,-0.0193
+wbm-1-38356,control,without,0.0061
+wbm-3-53386,control,without,-0.0331
+wbm-1-40827,control,without,0.0094
+wbm-1-37683,control,without,0.0049
+wbm-1-39638,control,without,-0.0028
+wbm-1-44671,control,without,0.0007
+wbm-2-36494,control,without,0.0082
+wbm-1-41347,control,without,0.0153
+wbm-3-52630,control,without,0.013
+wbm-4-17430,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-3-7861,control,without,0.0118
+wbm-4-889,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-3-75959,control,with Mn/Fe/Co/Cr/Ni/V,-0.0043
+wbm-1-43796,control,without,0.004
+wbm-1-38221,control,without,0.007
+wbm-4-24993,control,without,0.0078
+wbm-5-16454,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-5-16234,control,with Mn/Fe/Co/Cr/Ni/V,-0.005
+wbm-2-38356,control,with Mn/Fe/Co/Cr/Ni/V,-0.0159
+wbm-5-16269,control,with Mn/Fe/Co/Cr/Ni/V,-0.0126
+wbm-3-38480,control,without,-0.007
+wbm-1-46289,control,without,-0.0012
+wbm-2-39290,control,without,-0.0084
+wbm-3-59391,control,with Mn/Fe/Co/Cr/Ni/V,-0.0146
+wbm-2-39349,control,with Mn/Fe/Co/Cr/Ni/V,-0.0183
+wbm-5-16850,control,without,0.0091
+wbm-1-50356,control,without,0.0192
+wbm-2-43236,control,without,0.0077
+wbm-1-49410,control,without,0.0058
+wbm-1-50384,control,without,0.0164
+wbm-3-64305,control,without,-0.0109
+wbm-3-64323,control,without,0.0041
+wbm-2-42236,control,without,-0.0242
+wbm-2-43423,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-3-63880,control,without,0.0025
+wbm-2-51587,control,without,0.0033
+wbm-3-66661,control,without,-0.0016
+wbm-3-66746,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-3-67109,control,with Mn/Fe/Co/Cr/Ni/V,0.0042
+wbm-1-51966,control,without,-0.0242
+wbm-1-52074,control,without,-0.0001
+wbm-1-52301,control,without,-0.0001
+wbm-2-45480,control,with Mn/Fe/Co/Cr/Ni/V,-0.002
+wbm-5-19666,control,with Mn/Fe/Co/Cr/Ni/V,-0.0028
+wbm-3-68602,control,with Mn/Fe/Co/Cr/Ni/V,-0.0066
+wbm-4-35904,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-2-47659,control,with Mn/Fe/Co/Cr/Ni/V,-0.0092
+wbm-4-36361,control,with Mn/Fe/Co/Cr/Ni/V,-0.0254
+wbm-1-54580,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-2-47889,control,with Mn/Fe/Co/Cr/Ni/V,-0.0031
+wbm-1-55517,control,without,0.0026
+wbm-1-55716,control,without,0.0043
+wbm-1-57004,control,without,0.003
+wbm-1-57850,control,with Mn/Fe/Co/Cr/Ni/V,-0.0017
+wbm-3-36868,control,without,-0.002
+wbm-2-50916,control,with Mn/Fe/Co/Cr/Ni/V,0.0061
+wbm-2-50904,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-3-75600,control,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-4-38357,control,with Mn/Fe/Co/Cr/Ni/V,0.0063
+wbm-3-75651,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-1-59260,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-3-75428,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-3-75839,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-4-38181,control,with Mn/Fe/Co/Cr/Ni/V,-0.0112
+wbm-2-51248,control,without,-0.0223
+wbm-2-51269,control,without,0.0062
+wbm-4-39254,control,without,0.0062
+wbm-2-15252,control,without,0.009
+wbm-3-1921,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-3-1011,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-2-2022,control,with Mn/Fe/Co/Cr/Ni/V,-0.0007
+wbm-3-1025,control,with Mn/Fe/Co/Cr/Ni/V,-0.0046
+wbm-4-8409,control,with Mn/Fe/Co/Cr/Ni/V,0.0062
+wbm-3-3041,control,with Mn/Fe/Co/Cr/Ni/V,-0.0362
+wbm-4-446,control,with Mn/Fe/Co/Cr/Ni/V,-0.0364
+wbm-2-1379,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-1-1200,control,without,0.0033
+wbm-3-2044,control,without,0.0113
+wbm-2-1532,control,without,0.005
+wbm-2-26519,control,without,0.013
+wbm-3-6597,control,without,-0.0014
+wbm-2-4200,control,without,-0.0066
+wbm-4-37037,control,without,0.0038
+wbm-1-1830,control,without,0.0023
+wbm-1-4593,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-4-3627,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-4-4163,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-4-32619,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-4-4438,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-2-4795,control,without,-0.0085
+wbm-4-3647,control,without,-0.0043
+wbm-4-3676,control,without,-0.0086
+wbm-3-7299,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-4-899,control,without,0.0009
+wbm-4-6682,control,with Mn/Fe/Co/Cr/Ni/V,-0.0116
+wbm-2-3539,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-13083,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-1-8614,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-2-9430,control,without,0.0127
+wbm-1-9238,control,without,0.0009
+wbm-3-12387,control,with Mn/Fe/Co/Cr/Ni/V,-0.0026
+wbm-2-8554,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-1-53490,control,without,-0.0026
+wbm-2-9229,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-3-13680,control,without,0.0109
+wbm-3-14647,control,without,0.0185
+wbm-3-18685,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-3-15324,control,with Mn/Fe/Co/Cr/Ni/V,-0.0009
+wbm-1-9938,control,with Mn/Fe/Co/Cr/Ni/V,-0.0143
+wbm-1-11845,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-2-12217,control,with Mn/Fe/Co/Cr/Ni/V,0.0077
+wbm-3-16731,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-2-11190,control,with Mn/Fe/Co/Cr/Ni/V,0.0111
+wbm-4-8453,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-3-18593,control,with Mn/Fe/Co/Cr/Ni/V,0.0114
+wbm-5-5307,control,with Mn/Fe/Co/Cr/Ni/V,-0.0548
+wbm-3-18373,control,with Mn/Fe/Co/Cr/Ni/V,0.0035
+wbm-1-12864,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-2-12818,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-1-12511,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-1-12559,control,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-4-1921,control,with Mn/Fe/Co/Cr/Ni/V,-0.0134
+wbm-3-46233,control,with Mn/Fe/Co/Cr/Ni/V,0.0096
+wbm-2-12438,control,with Mn/Fe/Co/Cr/Ni/V,-0.0703
+wbm-5-5144,control,with Mn/Fe/Co/Cr/Ni/V,-0.0957
+wbm-1-12430,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-5-5065,control,with Mn/Fe/Co/Cr/Ni/V,-0.0695
+wbm-3-18810,control,with Mn/Fe/Co/Cr/Ni/V,-0.0187
+wbm-3-18804,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-3-18369,control,with Mn/Fe/Co/Cr/Ni/V,-0.1079
+wbm-1-12335,control,with Mn/Fe/Co/Cr/Ni/V,-0.0009
+wbm-5-5047,control,with Mn/Fe/Co/Cr/Ni/V,-0.0071
+wbm-3-18839,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-12401,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-12399,control,with Mn/Fe/Co/Cr/Ni/V,-0.0078
+wbm-2-12429,control,with Mn/Fe/Co/Cr/Ni/V,0.0076
+wbm-3-19099,control,with Mn/Fe/Co/Cr/Ni/V,-0.0231
+wbm-4-8974,control,without,0.0039
+wbm-5-19615,control,with Mn/Fe/Co/Cr/Ni/V,0.0032
+wbm-4-6728,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-1-17734,control,with Mn/Fe/Co/Cr/Ni/V,-0.0169
+wbm-2-15545,control,without,-0.0114
+wbm-1-58480,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-4-5929,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-1-30687,control,without,-0.0409
+wbm-1-36282,control,with Mn/Fe/Co/Cr/Ni/V,0.0041
+wbm-3-23311,control,without,-0.0114
+wbm-4-11459,control,with Mn/Fe/Co/Cr/Ni/V,0.0108
+wbm-5-7812,control,with Mn/Fe/Co/Cr/Ni/V,-0.0128
+wbm-1-17466,control,with Mn/Fe/Co/Cr/Ni/V,0.0116
+wbm-1-16859,control,with Mn/Fe/Co/Cr/Ni/V,0.0014
+wbm-4-12347,control,with Mn/Fe/Co/Cr/Ni/V,-0.0047
+wbm-4-12493,control,with Mn/Fe/Co/Cr/Ni/V,0.0026
+wbm-1-16922,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-1-27870,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-4-11638,control,with Mn/Fe/Co/Cr/Ni/V,0.0008
+wbm-4-35225,control,with Mn/Fe/Co/Cr/Ni/V,-0.0001
+wbm-3-24464,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-3-26633,control,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-4-12603,control,with Mn/Fe/Co/Cr/Ni/V,-0.0066
+wbm-3-32732,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-3-27093,control,with Mn/Fe/Co/Cr/Ni/V,-0.0054
+wbm-3-24795,control,with Mn/Fe/Co/Cr/Ni/V,0.0039
+wbm-3-27335,control,with Mn/Fe/Co/Cr/Ni/V,0.0203
+wbm-5-19944,control,with Mn/Fe/Co/Cr/Ni/V,0.0003
+wbm-3-46167,control,with Mn/Fe/Co/Cr/Ni/V,-0.0957
+wbm-5-18968,control,with Mn/Fe/Co/Cr/Ni/V,-0.0069
+wbm-3-26279,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-4-12496,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-4-12499,control,with Mn/Fe/Co/Cr/Ni/V,0.0016
+wbm-1-17834,control,with Mn/Fe/Co/Cr/Ni/V,-0.0087
+wbm-3-26419,control,with Mn/Fe/Co/Cr/Ni/V,0.0523
+wbm-2-17472,control,with Mn/Fe/Co/Cr/Ni/V,-0.0042
+wbm-2-17832,control,with Mn/Fe/Co/Cr/Ni/V,-0.0399
+wbm-2-17389,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-4-12228,control,with Mn/Fe/Co/Cr/Ni/V,0.0055
+wbm-3-24196,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-4-12128,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-17186,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-24419,control,with Mn/Fe/Co/Cr/Ni/V,0.0028
+wbm-3-26499,control,with Mn/Fe/Co/Cr/Ni/V,0.0062
+wbm-3-1698,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-2-17965,control,with Mn/Fe/Co/Cr/Ni/V,-0.0061
+wbm-3-25172,control,with Mn/Fe/Co/Cr/Ni/V,-0.0047
+wbm-4-12151,control,with Mn/Fe/Co/Cr/Ni/V,-0.0104
+wbm-3-26772,control,with Mn/Fe/Co/Cr/Ni/V,-0.0028
+wbm-3-24656,control,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-1-17005,control,with Mn/Fe/Co/Cr/Ni/V,-0.0048
+wbm-1-17112,control,with Mn/Fe/Co/Cr/Ni/V,0.006
+wbm-4-27616,control,without,0.0087
+wbm-4-13788,control,without,-0.0127
+wbm-3-29305,control,without,-0.0001
+wbm-4-23512,control,without,0.0025
+wbm-4-34189,control,without,0.0029
+wbm-4-15239,control,without,0.0027
+wbm-3-30573,control,without,-0.0028
+wbm-1-19860,control,without,-0.0031
+wbm-4-15595,control,with Mn/Fe/Co/Cr/Ni/V,-0.0082
+wbm-1-21530,control,without,-0.0085
+wbm-3-34394,control,without,0.0036
+wbm-2-9385,control,without,0.0063
+wbm-4-17358,control,with Mn/Fe/Co/Cr/Ni/V,-0.0004
+wbm-3-35032,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-4-18173,control,without,0.0018
+wbm-1-7874,control,with Mn/Fe/Co/Cr/Ni/V,-0.0041
+wbm-3-45891,control,with Mn/Fe/Co/Cr/Ni/V,-0.0019
+wbm-3-74989,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-3-37711,control,without,0.0039
+wbm-3-37713,control,without,0.0046
+wbm-5-11699,control,with Mn/Fe/Co/Cr/Ni/V,-0.0049
+wbm-3-38323,control,without,0.0034
+wbm-1-28134,control,with Mn/Fe/Co/Cr/Ni/V,0.0121
+wbm-1-27421,control,without,0.0072
+wbm-3-38616,control,without,-0.0007
+wbm-1-27671,control,with Mn/Fe/Co/Cr/Ni/V,-0.0027
+wbm-1-27693,control,with Mn/Fe/Co/Cr/Ni/V,0.0102
+wbm-4-18903,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-2-26010,control,with Mn/Fe/Co/Cr/Ni/V,-0.0484
+wbm-1-27869,control,with Mn/Fe/Co/Cr/Ni/V,0.009
+wbm-1-27882,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-3-37853,control,with Mn/Fe/Co/Cr/Ni/V,0.0068
+wbm-1-27192,control,with Mn/Fe/Co/Cr/Ni/V,-0.0767
+wbm-3-39101,control,without,0.003
+wbm-1-28151,control,with Mn/Fe/Co/Cr/Ni/V,0.0027
+wbm-4-19839,control,with Mn/Fe/Co/Cr/Ni/V,0.0043
+wbm-1-28533,control,with Mn/Fe/Co/Cr/Ni/V,0.0046
+wbm-1-28877,control,without,0.0083
+wbm-2-27104,control,without,0.0284
+wbm-3-41444,control,with Mn/Fe/Co/Cr/Ni/V,-0.0048
+wbm-2-27187,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-2-27773,control,with Mn/Fe/Co/Cr/Ni/V,0.008
+wbm-3-41962,control,with Mn/Fe/Co/Cr/Ni/V,0.0037
+wbm-1-29710,control,with Mn/Fe/Co/Cr/Ni/V,0.0111
+wbm-2-50149,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-3-42365,control,with Mn/Fe/Co/Cr/Ni/V,-0.0066
+wbm-3-40742,control,with Mn/Fe/Co/Cr/Ni/V,-0.0038
+wbm-3-42376,control,with Mn/Fe/Co/Cr/Ni/V,-0.0123
+wbm-2-28146,control,with Mn/Fe/Co/Cr/Ni/V,0.0119
+wbm-2-27442,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-2-27393,control,with Mn/Fe/Co/Cr/Ni/V,0.0106
+wbm-4-21858,control,with Mn/Fe/Co/Cr/Ni/V,0.0025
+wbm-2-38097,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-1-55067,control,with Mn/Fe/Co/Cr/Ni/V,-0.0014
+wbm-3-42624,control,with Mn/Fe/Co/Cr/Ni/V,-0.1094
+wbm-3-42844,control,with Mn/Fe/Co/Cr/Ni/V,0.011
+wbm-3-42916,control,with Mn/Fe/Co/Cr/Ni/V,0.01
+wbm-1-30031,control,with Mn/Fe/Co/Cr/Ni/V,0.0072
+wbm-1-29651,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-4-20677,control,with Mn/Fe/Co/Cr/Ni/V,-0.0052
+wbm-1-29570,control,with Mn/Fe/Co/Cr/Ni/V,0.0091
+wbm-3-40605,control,with Mn/Fe/Co/Cr/Ni/V,0.0004
+wbm-3-42886,control,with Mn/Fe/Co/Cr/Ni/V,0.0126
+wbm-3-41304,control,with Mn/Fe/Co/Cr/Ni/V,0.0071
+wbm-1-30007,control,with Mn/Fe/Co/Cr/Ni/V,0.0087
+wbm-4-20513,control,with Mn/Fe/Co/Cr/Ni/V,0.0007
+wbm-4-15687,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-2-27636,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-3-40438,control,with Mn/Fe/Co/Cr/Ni/V,-0.0091
+wbm-3-41561,control,with Mn/Fe/Co/Cr/Ni/V,0.002
+wbm-3-40470,control,with Mn/Fe/Co/Cr/Ni/V,0.0015
+wbm-4-20872,control,with Mn/Fe/Co/Cr/Ni/V,-0.0029
+wbm-4-21264,control,with Mn/Fe/Co/Cr/Ni/V,-0.0026
+wbm-1-29512,control,with Mn/Fe/Co/Cr/Ni/V,-0.0157
+wbm-3-40525,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-5-2597,control,with Mn/Fe/Co/Cr/Ni/V,0.0048
+wbm-2-27225,control,with Mn/Fe/Co/Cr/Ni/V,0.0029
+wbm-4-20673,control,with Mn/Fe/Co/Cr/Ni/V,0.0049
+wbm-3-42294,control,with Mn/Fe/Co/Cr/Ni/V,0.011
+wbm-3-42330,control,with Mn/Fe/Co/Cr/Ni/V,-0.021
+wbm-1-29113,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-1-29779,control,with Mn/Fe/Co/Cr/Ni/V,-0.0155
+wbm-3-42529,control,with Mn/Fe/Co/Cr/Ni/V,-0.0481
+wbm-3-42582,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-4-21734,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-3-42895,control,with Mn/Fe/Co/Cr/Ni/V,0.0069
+wbm-3-40968,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-1-29953,control,with Mn/Fe/Co/Cr/Ni/V,0.0058
+wbm-3-64507,control,with Mn/Fe/Co/Cr/Ni/V,-0.0031
+wbm-1-29210,control,with Mn/Fe/Co/Cr/Ni/V,0.007
+wbm-2-27378,control,with Mn/Fe/Co/Cr/Ni/V,-0.0059
+wbm-4-21868,control,with Mn/Fe/Co/Cr/Ni/V,0.0011
+wbm-1-29383,control,with Mn/Fe/Co/Cr/Ni/V,0.0022
+wbm-4-20990,control,with Mn/Fe/Co/Cr/Ni/V,-0.0011
+wbm-3-46347,control,without,0.0149
+wbm-2-50178,control,without,-0.0011
+wbm-4-22906,control,without,-0.0106
+wbm-1-32462,control,without,-0.0012
+wbm-3-46986,control,without,0.0007
+wbm-4-23684,control,with Mn/Fe/Co/Cr/Ni/V,0.0086
+wbm-3-49038,control,with Mn/Fe/Co/Cr/Ni/V,-0.0015
+wbm-2-32809,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-4-24818,control,with Mn/Fe/Co/Cr/Ni/V,0.0013
+wbm-4-23685,control,with Mn/Fe/Co/Cr/Ni/V,-0.0062
+wbm-2-32819,control,with Mn/Fe/Co/Cr/Ni/V,-0.0107
+wbm-2-31962,control,with Mn/Fe/Co/Cr/Ni/V,-0.0083
+wbm-5-14644,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-3-48545,control,with Mn/Fe/Co/Cr/Ni/V,-0.0075
+wbm-4-24894,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-3-52104,control,without,0.0032
+wbm-3-52117,control,without,-0.0409
+wbm-1-41269,control,without,-0.0272
+wbm-4-25612,control,without,0.011
+wbm-3-56934,control,without,-0.0158
+wbm-4-28615,control,with Mn/Fe/Co/Cr/Ni/V,-0.0017
+wbm-1-45616,control,with Mn/Fe/Co/Cr/Ni/V,-0.0871
+wbm-2-38353,control,with Mn/Fe/Co/Cr/Ni/V,-0.0048
+wbm-3-58196,control,with Mn/Fe/Co/Cr/Ni/V,-0.0018
+wbm-2-44349,control,without,-0.001
+wbm-3-58302,control,without,-0.0005
+wbm-2-38350,control,with Mn/Fe/Co/Cr/Ni/V,-0.0282
+wbm-2-38357,control,with Mn/Fe/Co/Cr/Ni/V,-0.0065
+wbm-2-38361,control,with Mn/Fe/Co/Cr/Ni/V,-0.0568
+wbm-2-38685,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-1-26932,control,without,0.0038
+wbm-4-37305,control,without,0.0049
+wbm-4-29690,control,without,0.0033
+wbm-2-46988,control,without,-0.0021
+wbm-2-37406,control,without,0.0132
+wbm-3-63928,control,without,-0.0074
+wbm-5-18636,control,without,-0.0005
+wbm-2-43222,control,without,0.0005
+wbm-5-18607,control,without,0.0066
+wbm-1-49381,control,without,0.004
+wbm-3-64203,control,without,0.0046
+wbm-1-49960,control,without,0.0015
+wbm-2-43281,control,without,-0.0013
+wbm-3-63524,control,with Mn/Fe/Co/Cr/Ni/V,-0.001
+wbm-2-43496,control,without,-0.0009
+wbm-2-43831,control,with Mn/Fe/Co/Cr/Ni/V,-0.0024
+wbm-2-15622,control,without,-0.0132
+wbm-1-51639,control,with Mn/Fe/Co/Cr/Ni/V,0.0005
+wbm-1-51190,control,with Mn/Fe/Co/Cr/Ni/V,-0.0013
+wbm-1-51200,control,with Mn/Fe/Co/Cr/Ni/V,-0.0118
+wbm-4-33723,control,with Mn/Fe/Co/Cr/Ni/V,0.0021
+wbm-1-51276,control,with Mn/Fe/Co/Cr/Ni/V,-0.0057
+wbm-1-52133,control,without,0.0002
+wbm-2-44613,control,without,0.0076
+wbm-1-52291,control,without,-0.0016
+wbm-2-44873,control,without,-0.0039
+wbm-1-52391,control,without,0.0026
+wbm-5-19570,control,without,0.0012
+wbm-5-19588,control,without,0.0077
+wbm-1-3177,control,without,-0.0042
+wbm-2-20427,control,without,-0.0048
+wbm-1-53290,control,with Mn/Fe/Co/Cr/Ni/V,0.0006
+wbm-2-47147,control,with Mn/Fe/Co/Cr/Ni/V,-0.007
+wbm-4-35646,control,with Mn/Fe/Co/Cr/Ni/V,0.0012
+wbm-3-70809,control,with Mn/Fe/Co/Cr/Ni/V,-0.0021
+wbm-4-34708,control,with Mn/Fe/Co/Cr/Ni/V,-0.0008
+wbm-2-47167,control,with Mn/Fe/Co/Cr/Ni/V,-0.0151
+wbm-1-53303,control,with Mn/Fe/Co/Cr/Ni/V,-0.0045
+wbm-4-34803,control,with Mn/Fe/Co/Cr/Ni/V,-0.0002
+wbm-1-54858,control,with Mn/Fe/Co/Cr/Ni/V,0.0001
+wbm-2-47320,control,with Mn/Fe/Co/Cr/Ni/V,-0.0189
+wbm-4-35815,control,without,0.0032
+wbm-1-53580,control,with Mn/Fe/Co/Cr/Ni/V,0.0002
+wbm-4-34935,control,without,0.0029
+wbm-4-36005,control,with Mn/Fe/Co/Cr/Ni/V,-0.0032
+wbm-1-55148,control,with Mn/Fe/Co/Cr/Ni/V,-0.0068
+wbm-4-34964,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-2-48240,control,without,-0.003
+wbm-1-55876,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-70203,control,without,-0.0019
+wbm-1-55046,control,with Mn/Fe/Co/Cr/Ni/V,-0.0074
+wbm-4-36048,control,without,-0.0254
+wbm-1-54668,control,without,-0.0056
+wbm-1-2306,control,with Mn/Fe/Co/Cr/Ni/V,-0.0209
+wbm-3-68838,control,with Mn/Fe/Co/Cr/Ni/V,-0.004
+wbm-4-35023,control,without,-0.0012
+wbm-4-36165,control,without,0.0318
+wbm-1-55684,control,without,0.006
+wbm-3-73566,control,without,0.0064
+wbm-3-73870,control,without,-0.0152
+wbm-3-73985,control,without,-0.0008
+wbm-3-74014,control,without,0.0011
+wbm-3-74018,control,without,0.0083
+wbm-1-38323,control,without,0.0059
+wbm-3-74783,control,with Mn/Fe/Co/Cr/Ni/V,0.0066
+wbm-3-74562,control,without,-0.0004
+wbm-3-74464,control,without,0.0028
+wbm-4-37134,control,without,0.0024
+wbm-3-74945,control,without,0.0001
+wbm-1-58404,control,without,0.0012
+wbm-2-50471,control,without,0.0017
+wbm-3-74879,control,without,0.0013
+wbm-3-1433,control,without,0.0094
+wbm-1-58274,control,with Mn/Fe/Co/Cr/Ni/V,-0.003
+wbm-1-57992,control,with Mn/Fe/Co/Cr/Ni/V,-0.0044
+wbm-1-57840,control,without,-0.0089
+wbm-4-37615,control,with Mn/Fe/Co/Cr/Ni/V,0.0023
+wbm-4-37959,control,without,0.0011
+wbm-1-59278,control,with Mn/Fe/Co/Cr/Ni/V,-0.0056
+wbm-5-22107,control,with Mn/Fe/Co/Cr/Ni/V,-0.0314
+wbm-4-38341,control,with Mn/Fe/Co/Cr/Ni/V,0.0031
+wbm-4-38366,control,with Mn/Fe/Co/Cr/Ni/V,0.001
+wbm-3-75819,control,with Mn/Fe/Co/Cr/Ni/V,0.0078
+wbm-3-75560,control,with Mn/Fe/Co/Cr/Ni/V,-0.0006
+wbm-4-38397,control,with Mn/Fe/Co/Cr/Ni/V,0.0017
+wbm-5-22025,control,with Mn/Fe/Co/Cr/Ni/V,0.0024
+wbm-3-75547,control,with Mn/Fe/Co/Cr/Ni/V,0.0019
+wbm-4-38250,control,with Mn/Fe/Co/Cr/Ni/V,0.0018
+wbm-5-21981,control,with Mn/Fe/Co/Cr/Ni/V,-0.0039
+wbm-4-16130,control,with Mn/Fe/Co/Cr/Ni/V,0.0053
+wbm-3-76331,control,without,0.0063
+wbm-1-59720,control,without,-0.0009
+wbm-1-59810,control,without,0.0121
+wbm-2-51177,control,without,0.0063
+wbm-2-51235,control,without,0.0096
+wbm-3-76075,control,without,-0.0014
+wbm-2-51253,control,without,-0.0054
+wbm-1-59987,control,without,0.0025
+wbm-2-51079,control,without,0.0156
+wbm-1-60248,control,without,-0.0037
+wbm-1-16442,control,without,0.0009
+wbm-2-52636,control,without,0.0107
+wbm-2-52640,control,without,0.0108
+wbm-2-30757,control,without,-0.0025
+wbm-3-13328,control,without,0.0049
